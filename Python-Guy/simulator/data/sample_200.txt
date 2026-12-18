@@ -1,0 +1,77 @@
+AUTH 2026-12-09T08:15:23Z vpn-gw sshd[101]: Accepted password for alice from 10.0.1.10 port 52114 ssh2
+AUTH 2026-12-09T08:16:45Z vpn-gw sshd[102]: Accepted password for bob from 10.0.1.11 port 52115 ssh2
+AUTH 2026-12-09T08:18:12Z vpn-gw sshd[103]: Accepted password for carol from 10.0.1.12 port 52116 ssh2
+AUTH 2026-12-09T08:20:33Z vpn-gw sshd[104]: Failed password for dave from 10.0.1.13 port 52117 ssh2
+AUTH 2026-12-09T08:21:01Z vpn-gw sshd[105]: Accepted password for dave from 10.0.1.13 port 52118 ssh2
+AUTH 2026-12-09T08:25:44Z vpn-gw sshd[106]: Accepted password for eve from 10.0.1.14 port 52119 ssh2
+AUTH 2026-12-09T08:30:11Z vpn-gw sshd[107]: Accepted password for frank from 10.0.1.15 port 52120 ssh2
+AUTH 2026-12-09T08:35:22Z vpn-gw sshd[108]: Accepted password for grace from 10.0.1.16 port 52121 ssh2
+AUTH 2026-12-09T08:40:05Z vpn-gw sshd[109]: Accepted password for henry from 10.0.1.17 port 52122 ssh2
+AUTH 2026-12-09T08:45:30Z vpn-gw sshd[110]: Accepted password for svc-backup from 10.0.1.100 port 52123 ssh2
+WEB 10.0.1.10 - - [09/Dec/2026:08:15:30 +0000] "GET /dashboard HTTP/1.1" 200 1234 "-" "Mozilla/5.0"
+WEB 10.0.1.11 - - [09/Dec/2026:08:17:02 +0000] "GET /api/users HTTP/1.1" 200 567 "-" "Mozilla/5.0"
+WEB 10.0.1.12 - - [09/Dec/2026:08:18:45 +0000] "POST /api/reports HTTP/1.1" 201 890 "-" "Mozilla/5.0"
+WEB 10.0.1.13 - - [09/Dec/2026:08:22:10 +0000] "GET /settings HTTP/1.1" 200 432 "-" "Mozilla/5.0"
+WEB 10.0.1.14 - - [09/Dec/2026:08:26:33 +0000] "GET /profile HTTP/1.1" 200 765 "-" "Mozilla/5.0"
+WEB 10.0.1.15 - - [09/Dec/2026:08:31:22 +0000] "GET /api/health HTTP/1.1" 200 123 "-" "Mozilla/5.0"
+WEB 10.0.1.16 - - [09/Dec/2026:08:36:15 +0000] "GET /docs HTTP/1.1" 200 2345 "-" "Mozilla/5.0"
+WEB 10.0.1.17 - - [09/Dec/2026:08:41:08 +0000] "GET /help HTTP/1.1" 200 678 "-" "Mozilla/5.0"
+WEB 10.0.1.100 - - [09/Dec/2026:08:46:20 +0000] "GET /api/metrics HTTP/1.1" 200 345 "-" "Mozilla/5.0"
+WEB 10.0.1.10 - - [09/Dec/2026:09:15:00 +0000] "GET /admin HTTP/1.1" 404 512 "-" "Mozilla/5.0"
+DATABASE 2026-12-09 08:20:15 DB_USER=alice QUERY=SELECT * FROM customers WHERE id = ? STATUS=SUCCESS ROWS=12
+DATABASE 2026-12-09 08:22:30 DB_USER=bob QUERY=SELECT * FROM orders WHERE user_id = ? STATUS=SUCCESS ROWS=45
+DATABASE 2026-12-09 08:25:45 DB_USER=carol QUERY=SELECT COUNT(*) FROM products STATUS=SUCCESS ROWS=1
+DATABASE 2026-12-09 08:28:20 DB_USER=dave QUERY=UPDATE users SET last_login = ? WHERE id = ? STATUS=SUCCESS ROWS=1
+DATABASE 2026-12-09 08:32:10 DB_USER=eve QUERY=INSERT INTO audit_log (user, action) VALUES (?, ?) STATUS=SUCCESS ROWS=1
+DATABASE 2026-12-09 08:36:55 DB_USER=frank QUERY=SELECT * FROM sessions WHERE user = ? STATUS=SUCCESS ROWS=3
+DATABASE 2026-12-09 08:41:22 DB_USER=grace QUERY=SELECT name, email FROM users WHERE dept = ? STATUS=SUCCESS ROWS=28
+DATABASE 2026-12-09 08:46:05 DB_USER=henry QUERY=DELETE FROM temp_files WHERE created < ? STATUS=SUCCESS ROWS=15
+DATABASE 2026-12-09 08:50:30 DB_USER=svc-backup QUERY=SELECT * FROM customers STATUS=SUCCESS ROWS=400
+ENDPOINT 2026-12-09 08:18:20 HOST=web-01 USER=alice PROCESS=chrome.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 08:21:45 HOST=app-02 USER=bob PROCESS=code.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 08:24:30 HOST=db-01 USER=carol PROCESS=python.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 08:27:55 HOST=fs-03 USER=dave PROCESS=powershell.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 08:31:10 HOST=dc-01 USER=eve PROCESS=java.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 08:34:22 HOST=web-01 USER=frank PROCESS=node.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 08:38:45 HOST=app-02 USER=grace PROCESS=chrome.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 08:43:10 HOST=db-01 USER=henry PROCESS=python.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 08:48:33 HOST=fs-03 USER=svc-backup PROCESS=cmd.exe ACTION=PROCESS_START
+CLOUD 2026-12-09 08:17:10 CLOUD_USER=alice ACTION=ConsoleLogin RESOURCE=aws-console STATUS=SUCCESS
+CLOUD 2026-12-09 08:23:55 CLOUD_USER=bob ACTION=ListBuckets RESOURCE=s3-bucket-prod STATUS=SUCCESS
+CLOUD 2026-12-09 08:29:40 CLOUD_USER=carol ACTION=GetObject RESOURCE=s3-bucket-logs STATUS=SUCCESS
+CLOUD 2026-12-09 08:35:20 CLOUD_USER=dave ACTION=CreateAccessKey RESOURCE=iam-user-backup STATUS=SUCCESS
+CLOUD 2026-12-09 08:42:15 CLOUD_USER=eve ACTION=ConsoleLogin RESOURCE=aws-console STATUS=SUCCESS
+CLOUD 2026-12-09 08:47:50 CLOUD_USER=frank ACTION=ListBuckets RESOURCE=s3-bucket-prod STATUS=SUCCESS
+CLOUD 2026-12-09 08:52:25 CLOUD_USER=grace ACTION=GetObject RESOURCE=s3-bucket-logs STATUS=SUCCESS
+CLOUD 2026-12-09 08:57:00 CLOUD_USER=henry ACTION=ConsoleLogin RESOURCE=aws-console STATUS=SUCCESS
+CLOUD 2026-12-09 09:02:40 CLOUD_USER=svc-backup ACTION=ListBuckets RESOURCE=s3-bucket-prod STATUS=SUCCESS
+AUTH 2026-12-09T01:12:05Z vpn-gw sshd[201]: Failed password for jdoe from 203.0.113.45 port 52114 ssh2
+AUTH 2026-12-09T01:12:08Z vpn-gw sshd[202]: Failed password for jdoe from 203.0.113.45 port 52115 ssh2
+AUTH 2026-12-09T01:12:12Z vpn-gw sshd[203]: Failed password for jdoe from 203.0.113.45 port 52116 ssh2
+AUTH 2026-12-09T01:12:16Z vpn-gw sshd[204]: Failed password for jdoe from 203.0.113.45 port 52117 ssh2
+AUTH 2026-12-09T01:12:20Z vpn-gw sshd[205]: Failed password for jdoe from 203.0.113.45 port 52118 ssh2
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:10 +0000] "GET /admin HTTP/1.1" 404 512 "-" "Mozilla/5.0"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:15 +0000] "GET /.env HTTP/1.1" 404 512 "-" "Mozilla/5.0"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:20 +0000] "GET /wp-login.php HTTP/1.1" 404 512 "-" "Mozilla/5.0"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:25 +0000] "GET /administrator HTTP/1.1" 404 512 "-" "Mozilla/5.0"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:30 +0000] "GET /phpmyadmin HTTP/1.1" 404 512 "-" "Mozilla/5.0"
+AUTH 2026-12-09T01:35:10Z vpn-gw sshd[301]: Failed password for jdoe from 203.0.113.45 port 52200 ssh2
+AUTH 2026-12-09T01:35:13Z vpn-gw sshd[302]: Failed password for jdoe from 203.0.113.45 port 52201 ssh2
+AUTH 2026-12-09T01:35:16Z vpn-gw sshd[303]: Failed password for jdoe from 203.0.113.45 port 52202 ssh2
+AUTH 2026-12-09T01:35:19Z vpn-gw sshd[304]: Failed password for jdoe from 203.0.113.45 port 52203 ssh2
+AUTH 2026-12-09T01:35:22Z vpn-gw sshd[305]: Failed password for jdoe from 203.0.113.45 port 52204 ssh2
+AUTH 2026-12-09T02:03:11Z vpn-gw sshd[401]: Accepted password for jdoe from 203.0.113.45 port 52190 ssh2
+CLOUD 2026-12-09 02:21:44 CLOUD_USER=jdoe ACTION=AddUserToGroup RESOURCE=Domain-Admins STATUS=SUCCESS
+ENDPOINT 2026-12-09 02:40:10 HOST=app-02 USER=jdoe PROCESS=ssh.exe ACTION=REMOTE_LOGIN
+ENDPOINT 2026-12-09 02:41:22 HOST=db-01 USER=jdoe PROCESS=ssh.exe ACTION=REMOTE_LOGIN
+ENDPOINT 2026-12-09 02:42:35 HOST=fs-03 USER=jdoe PROCESS=ssh.exe ACTION=REMOTE_LOGIN
+ENDPOINT 2026-12-09 02:55:10 HOST=db-01 USER=jdoe PROCESS=whoami.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 02:56:25 HOST=db-01 USER=jdoe PROCESS=net.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 02:57:40 HOST=db-01 USER=jdoe PROCESS=mimikatz.exe ACTION=PROCESS_START
+DATABASE 2026-12-09 03:30:12 DB_USER=jdoe QUERY=SELECT * FROM customers STATUS=SUCCESS ROWS=18400
+ENDPOINT 2026-12-09 03:34:15 HOST=db-01 USER=jdoe PROCESS=rclone.exe ACTION=OUTBOUND_TRANSFER
+AUTH 2026-12-09T01:15:20Z vpn-gw sshd[501]: Failed password for msmith from 10.0.4.21 port 52300 ssh2
+AUTH 2026-12-09T01:18:45Z vpn-gw sshd[502]: Failed password for msmith from 10.0.4.21 port 52301 ssh2
+AUTH 2026-12-09T01:22:10Z vpn-gw sshd[503]: Failed password for msmith from 10.0.4.21 port 52302 ssh2
+AUTH 2026-12-09T01:26:35Z vpn-gw sshd[504]: Failed password for msmith from 10.0.4.21 port 52303 ssh2
+AUTH 2026-12-09T01:31:00Z vpn-gw sshd[505]: Failed password for msmith from 10.0.4.21 port 52304 ssh2
