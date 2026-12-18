@@ -18,7 +18,7 @@ def main():
     a = ap.parse_args()
 
     # Generate unique runId if not provided
-    run_id = a.run_id or "demo-" + datetime.datetime.utcnow().strftime("%m%d-%H%M%S")
+    run_id = a.run_id or "demo-" + datetime.datetime.now(datetime.timezone.utc).strftime("%m%d-%H%M%S")
 
     # Read log lines
     with open(a.file, "r", encoding="utf-8") as f:

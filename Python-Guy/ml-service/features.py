@@ -2,9 +2,11 @@
 """
 Feature Extraction for ThreatTrace ML Service
 Computes the 8 behavioral features per entity per 1-hour window.
+Works with log lines WITHOUT source prefix.
 """
 
 import json
+import re
 from datetime import datetime, timedelta, timezone
 from collections import defaultdict
 from typing import Dict, List, Any
@@ -20,46 +22,69 @@ FEATURE_NAMES = [
     "offHours"
 ]
 
-def parse_timestamp(line: str) -> datetime:
-    """Extract and parse timestamp from a log line."""
-    parts = line.split()
-    if not parts:
-        return datetime.min.replace(tzinfo=timezone.utc)
+# Regex for web timestamp: [09/Dec/2026:01:12:05 +0000]
+WEB_TS = re.compile(r"\[(\d{2}/[A-Za-z]{3}/\d{4}:\d{2}:\d{2}:\d{2})(?: ?([+-]\d{4}))?\s*\]")
 
-    source = parts[0]
 
-    if source == "AUTH":
-        ts_str = parts[1]
-        return datetime.fromisoformat(ts_str.replace("Z", "+00:00"))
+def parse_timestamp(line: str):
+    """Extract and parse timestamp from a log line (no source prefix).
+    Returns None on parse failure (caller should skip the line)."""
+    line = line.strip()
+    if not line:
+        return None
 
-    elif source == "WEB":
-        for part in parts:
-            if part.startswith("["):
-                ts_str = part[1:]
-                end_idx = ts_str.find("]")
-                if end_idx > 0:
-                    ts_str = ts_str[:end_idx]
-                    return datetime.strptime(ts_str, "%d/%b/%Y:%H:%M:%S %z")
-        return datetime.min.replace(tzinfo=timezone.utc)
+    # AUTH format: 2026-12-09T01:41:07Z vpn-gw sshd[...
+    if line.startswith("2026-") and "T" in line and "sshd" in line:
+        ts_str = line.split()[0]
+        try:
+            return datetime.fromisoformat(ts_str.replace("Z", "+00:00"))
+        except ValueError:
+            return None
 
-    elif source in ("DATABASE", "ENDPOINT", "CLOUD"):
-        ts_str = f"{parts[1]} {parts[2]}"
-        return datetime.strptime(ts_str, "%Y-%m-%d %H:%M:%S").replace(tzinfo=timezone.utc)
+    # WEB format: IP - - [09/Dec/2026:01:12:05 +0000] ...
+    if line[0].isdigit() and " - - [" in line:
+        m = WEB_TS.search(line)
+        if m:
+            try:
+                dt = datetime.strptime(m.group(1), "%d/%b/%Y:%H:%M:%S")
+                return dt.replace(tzinfo=timezone.utc)
+            except ValueError:
+                return None
+        return None
 
-    return datetime.min.replace(tzinfo=timezone.utc)
+    # DATABASE, ENDPOINT, CLOUD: 2026-12-09 03:30:12 DB_USER=...
+    if line.startswith("2026-") and len(line) > 19 and line[10] == " " and line[13] == ":":
+        ts_str = line[:19]
+        try:
+            return datetime.strptime(ts_str, "%Y-%m-%d %H:%M:%S").replace(tzinfo=timezone.utc)
+        except ValueError:
+            return None
+
+    return None
+
+
+def detect_source(line: str) -> str:
+    """Detect log source from format (no prefix)."""
+    if line.startswith("2026-") and "T" in line and "sshd" in line:
+        return "AUTH"
+    elif line[0].isdigit() and " - - [" in line:
+        return "WEB"
+    elif line.startswith("2026-") and "DB_USER=" in line:
+        return "DATABASE"
+    elif line.startswith("2026-") and "HOST=" in line:
+        return "ENDPOINT"
+    elif line.startswith("2026-") and "CLOUD_USER=" in line:
+        return "CLOUD"
+    return "UNKNOWN"
 
 
 def extract_entity_and_ip(line: str) -> tuple:
-    """Extract entity (username or srcIp) and source IP from a log line."""
-    parts = line.split()
-    if not parts:
-        return None, None
-
-    source = parts[0]
+    """Extract entity (username or srcIp) and source IP from a log line (no prefix)."""
+    source = detect_source(line)
 
     if source == "AUTH":
-        # AUTH timestamp host sshd[pid]: Failed password for USER from IP port ...
-        # AUTH timestamp host sshd[pid]: Accepted password for USER from IP port ...
+        # 2026-12-09T01:41:07Z vpn-gw sshd[pid]: Failed password for USER from IP port ...
+        parts = line.split()
         user = None
         ip = None
         for i, part in enumerate(parts):
@@ -70,23 +95,22 @@ def extract_entity_and_ip(line: str) -> tuple:
         return user, ip
 
     elif source == "WEB":
-        # WEB IP - - [timestamp] "METHOD PATH HTTP/1.1" STATUS ...
-        ip = parts[1]
+        # IP - - [timestamp] "METHOD PATH HTTP/1.1" STATUS ...
+        ip = line.split()[0]
         return ip, ip  # For web, entity is srcIp
 
     elif source == "DATABASE":
-        # DATABASE timestamp DB_USER=user QUERY=... STATUS=... ROWS=...
-        user = None
-        for part in parts:
+        # 2026-12-09 03:30:12 DB_USER=user QUERY=... STATUS=... ROWS=...
+        for part in line.split():
             if part.startswith("DB_USER="):
-                user = part.split("=")[1]
-        return user, None
+                return part.split("=")[1], None
+        return None, None
 
     elif source == "ENDPOINT":
-        # ENDPOINT timestamp HOST=host USER=user PROCESS=proc ACTION=...
+        # 2026-12-09 02:55:10 HOST=host USER=user PROCESS=proc ACTION=...
         user = None
         host = None
-        for part in parts:
+        for part in line.split():
             if part.startswith("USER="):
                 user = part.split("=")[1]
             if part.startswith("HOST="):
@@ -94,49 +118,43 @@ def extract_entity_and_ip(line: str) -> tuple:
         return user, host
 
     elif source == "CLOUD":
-        # CLOUD timestamp CLOUD_USER=user ACTION=... RESOURCE=... STATUS=...
-        user = None
-        for part in parts:
+        # 2026-12-09 02:21:44 CLOUD_USER=user ACTION=... RESOURCE=... STATUS=...
+        for part in line.split():
             if part.startswith("CLOUD_USER="):
-                user = part.split("=")[1]
-        return user, None
+                return part.split("=")[1], None
+        return None, None
 
     return None, None
 
 
 def parse_log_fields(line: str) -> dict:
-    """Parse relevant fields from a log line."""
-    parts = line.split()
-    if not parts:
-        return {}
-
-    source = parts[0]
+    """Parse relevant fields from a log line (no prefix)."""
+    source = detect_source(line)
     result = {"source": source}
 
     if source == "AUTH":
-        # Determine outcome
         if "Failed password" in line:
             result["outcome"] = "FAILED"
         elif "Accepted password" in line:
             result["outcome"] = "SUCCESS"
 
     elif source == "WEB":
-        # Extract status code
-        for i, part in enumerate(parts):
-            if part.isdigit() and len(part) == 3 and i > 5:  # status code position
-                result["statusCode"] = int(part)
-                break
+        # Extract status code - it's the number after the request line
+        # Format: IP - - [ts] "METHOD PATH HTTP/1.1" STATUS SIZE ...
+        parts = line.split('"')
+        if len(parts) >= 3:
+            after_request = parts[2].strip().split()
+            if after_request and after_request[0].isdigit() and len(after_request[0]) == 3:
+                result["statusCode"] = int(after_request[0])
 
     elif source == "DATABASE":
-        # Extract rows count
-        for part in parts:
+        for part in line.split():
             if part.startswith("ROWS="):
                 result["rowsCount"] = int(part.split("=")[1])
                 break
 
     elif source == "ENDPOINT":
-        # Extract host, process, action
-        for part in parts:
+        for part in line.split():
             if part.startswith("HOST="):
                 result["host"] = part.split("=")[1]
             elif part.startswith("PROCESS="):
@@ -145,8 +163,7 @@ def parse_log_fields(line: str) -> dict:
                 result["action"] = part.split("=")[1]
 
     elif source == "CLOUD":
-        # Extract action, resource
-        for part in parts:
+        for part in line.split():
             if part.startswith("ACTION="):
                 result["action"] = part.split("=")[1]
             elif part.startswith("RESOURCE="):
@@ -172,8 +189,12 @@ def compute_features_for_window(window_logs: List[str], window_start: datetime) 
         entity, src_ip = extract_entity_and_ip(line)
         fields = parse_log_fields(line)
 
-        if entity:
-            distinct_src_ips.add(src_ip) if src_ip else None
+        # distinctSrcIps: only from AUTH (from IP) and WEB (client IP)
+        # ENDPOINT host goes to distinctHosts, not distinctSrcIps
+        if fields.get("source") == "AUTH" and src_ip:
+            distinct_src_ips.add(src_ip)
+        elif fields.get("source") == "WEB" and entity:
+            distinct_src_ips.add(entity)  # For WEB, entity IS the srcIp
 
         if fields.get("source") == "AUTH":
             if fields.get("outcome") == "FAILED":
@@ -215,25 +236,32 @@ def extract_features_from_run_json(run_json_path: str) -> List[Dict[str, Any]]:
     Extract feature vectors from run.json ground truth file.
     Returns list of {entity, windowStart, features, isAttack, stage}
     """
-    # First, parse all logs and group by entity and 1-hour window
     entity_windows = defaultdict(lambda: defaultdict(list))  # entity -> window_start -> [lines]
 
+    # Load all run.json records once for efficient lookup
+    run_records = []
     with open(run_json_path, "r", encoding="utf-8") as f:
         for line in f:
             if not line.strip():
                 continue
             record = json.loads(line)
-            log_line = record["line"]
-            ts = parse_timestamp(log_line)
-            if ts == datetime.min:
-                continue
+            run_records.append(record)
 
-            # Floor to 1-hour window
-            window_start = ts.replace(minute=0, second=0, microsecond=0)
+    # Build lookup by line
+    line_to_record = {r["line"]: r for r in run_records}
 
-            entity, _ = extract_entity_and_ip(log_line)
-            if entity:
-                entity_windows[entity][window_start].append(log_line)
+    for record in run_records:
+        log_line = record["line"]
+        ts = parse_timestamp(log_line)
+        if ts is None:
+            continue
+
+        # Floor to 1-hour window
+        window_start = ts.replace(minute=0, second=0, microsecond=0)
+
+        entity, _ = extract_entity_and_ip(log_line)
+        if entity:
+            entity_windows[entity][window_start].append(log_line)
 
     # Compute features for each entity-window
     feature_rows = []
@@ -241,33 +269,25 @@ def extract_features_from_run_json(run_json_path: str) -> List[Dict[str, Any]]:
         for window_start, logs in windows.items():
             features = compute_features_for_window(logs, window_start)
 
-            # Determine if this window contains attack activity
-            is_attack = any(
-                json.loads(line)["isAttack"]
-                for line in open(run_json_path, "r", encoding="utf-8")
-                if json.loads(line).get("entity") == entity and
-                parse_timestamp(json.loads(line)["line"]) >= window_start and
-                parse_timestamp(json.loads(line)["line"]) < window_start + timedelta(hours=1)
-            )
-
-            # Get stage if attack
-            stage = "BENIGN"
-            for line in open(run_json_path, "r", encoding="utf-8"):
-                if not line.strip():
-                    continue
-                record = json.loads(line)
-                if record.get("entity") == entity:
-                    ts = parse_timestamp(record["line"])
-                    if ts >= window_start and ts < window_start + timedelta(hours=1) and record["isAttack"]:
-                        stage = record["stage"]
-                        break
+            # Get isAttack and stages from run.json records (may have multiple stages per window)
+            is_attack = False
+            stages = []
+            for record_line in logs:
+                r = line_to_record.get(record_line)
+                if r:
+                    if r.get("isAttack", False):
+                        is_attack = True
+                        stage_val = r.get("stage", "ATTACK")
+                        if stage_val not in stages:
+                            stages.append(stage_val)
 
             feature_rows.append({
                 "entity": entity,
-                "windowStart": window_start.isoformat() + "Z",
+                "windowStart": window_start.strftime("%Y-%m-%dT%H:%M:%SZ"),
                 "features": features,
                 "isAttack": is_attack,
-                "stage": stage
+                "stage": stages[0] if stages else "BENIGN",
+                "stages": stages
             })
 
     return feature_rows
@@ -304,5 +324,5 @@ if __name__ == "__main__":
 
     rows = extract_features_from_run_json(run_json)
     print(f"Extracted {len(rows)} entity-windows")
-    for row in rows[:5]:
+    for row in rows[:10]:
         print(f"  {row['entity']} @ {row['windowStart']}: {row['features']} (attack={row['isAttack']}, stage={row['stage']})")

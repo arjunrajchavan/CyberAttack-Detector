@@ -2,6 +2,7 @@
 """
 Evaluation script for ThreatTrace ML Service
 Computes precision, recall, and false positive rate on the attack scenario.
+Uses test set for honest evaluation.
 """
 
 import os
@@ -15,8 +16,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from features import extract_features_from_run_json
 from model import ThreatTraceModel
 
-def evaluate_model(run_json_path: str = "../simulator/data/run.json", threshold: float = 0.5) -> Dict[str, Any]:
-    """Evaluate the model on the attack scenario."""
+
+def evaluate_model(run_json_path: str = "../simulator/data/run.json", threshold: float = 0.6) -> Dict[str, Any]:
+    """Evaluate the model on the attack scenario with test set."""
 
     # Load model
     model = ThreatTraceModel()
@@ -36,13 +38,25 @@ def evaluate_model(run_json_path: str = "../simulator/data/run.json", threshold:
     print(f"Attack windows: {len(attack_rows)}")
     print(f"Benign windows: {len(benign_rows)}")
 
-    # Score all windows
+    # Use the same 60/20/20 split as training
+    benign_rows.sort(key=lambda x: x["windowStart"])
+    n = len(benign_rows)
+    test_start = int(n * 0.8)
+    test_rows = benign_rows[test_start:]
+
+    # Evaluate on test benign + attack windows
+    eval_rows = test_rows + attack_rows
+
+    print(f"\nTest evaluation: {len(test_rows)} benign + {len(attack_rows)} attack windows")
+    print(f"Threshold: {threshold}")
+
+    # Score all evaluation windows
     print("\nScoring windows...")
     y_true = []
     y_pred = []
     scores = []
 
-    for row in all_rows:
+    for row in eval_rows:
         result = model.score(row["features"], row["entity"])
         score = result["score"]
         is_attack = row["isAttack"]
@@ -52,7 +66,7 @@ def evaluate_model(run_json_path: str = "../simulator/data/run.json", threshold:
         scores.append(score)
 
         if is_attack or score >= threshold:
-            print(f"  {row['entity']} @ {row['windowStart']} (stage={row['stage']}): score={score:.4f}, pred={'ATTACK' if score >= threshold else 'BENIGN'}, true={'ATTACK' if is_attack else 'BENIGN'}")
+            print(f"  {row['entity']} @ {row['windowStart']} (stage={row['stage']}): score={score:.4f}, pred={'ATTACK' if score >= threshold else 'BENIGN'}, true={'ATTACK' if is_attack else 'BENIGN'} (z={result.get('zScore',0):.4f})")
 
     # Compute metrics
     y_true = np.array(y_true)
@@ -81,7 +95,7 @@ def evaluate_model(run_json_path: str = "../simulator/data/run.json", threshold:
             stage_results[stage]["detected"] += 1
 
     print("\n" + "="*60)
-    print("EVALUATION RESULTS")
+    print("EVALUATION RESULTS (Test Set)")
     print("="*60)
     print(f"Threshold: {threshold}")
     print(f"Precision: {precision:.4f}")
@@ -98,11 +112,19 @@ def evaluate_model(run_json_path: str = "../simulator/data/run.json", threshold:
         rate = res["detected"] / res["total"] if res["total"] > 0 else 0
         print(f"  {stage}: {res['detected']}/{res['total']} ({rate:.1%})")
 
-    # Count total attack stages detected (out of 7 main stages + decoy)
+    # Count main attack stages detected
     main_stages = ["RECONNAISSANCE", "CREDENTIAL_ACCESS", "INITIAL_ACCESS",
                    "PRIVILEGE_ESCALATION", "LATERAL_MOVEMENT", "DISCOVERY", "EXFILTRATION"]
     detected_main = sum(1 for s in main_stages if stage_results.get(s, {}).get("detected", 0) > 0)
     print(f"\nMain attack stages detected: {detected_main}/7")
+
+    # Score ranges
+    val_scores = [s for i, s in enumerate(scores) if not y_true[i]]
+    atk_scores = [s for i, s in enumerate(scores) if y_true[i]]
+    if val_scores and atk_scores:
+        print(f"\nBenign score range: {min(val_scores):.4f} - {max(val_scores):.4f}")
+        print(f"Attack score range: {min(atk_scores):.4f} - {max(atk_scores):.4f}")
+        print(f"Score gap (min attack - max benign): {min(atk_scores) - max(val_scores):.4f}")
 
     # Generate metrics table for README
     print("\n" + "="*60)
@@ -139,11 +161,12 @@ def evaluate_model(run_json_path: str = "../simulator/data/run.json", threshold:
         "stage_results": stage_results
     }
 
+
 if __name__ == "__main__":
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("--run-json", default="../simulator/data/run.json")
-    ap.add_argument("--threshold", type=float, default=0.5)
+    ap.add_argument("--threshold", type=float, default=0.6)
     args = ap.parse_args()
 
     evaluate_model(args.run_json, args.threshold)

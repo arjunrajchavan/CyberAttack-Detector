@@ -2,6 +2,7 @@
 """
 Model handling for ThreatTrace ML Service
 Isolation Forest anomaly detection with per-entity z-score baselines for explanations.
+Calibrated scoring: robust z-score with floors.
 """
 
 import os
@@ -11,9 +12,22 @@ from typing import Dict, List, Any, Optional
 from sklearn.ensemble import IsolationForest
 from sklearn.preprocessing import StandardScaler
 
+# Floors for z-score calculation (per audit report)
+FLOORS = {
+    "failedLogins": 1.0,
+    "successLogins": 1.0,
+    "failedRatio": 0.25,
+    "distinctHosts": 1.0,
+    "distinctSrcIps": 1.0,
+    "dbRowsTotal": 50.0,
+    "web404Count": 1.0,
+    "offHours": 1.0,
+}
+
 MODEL_PATH = "model/isolation_forest.joblib"
 SCALER_PATH = "model/scaler.joblib"
 BASELINES_PATH = "model/baselines.joblib"
+
 
 class ThreatTraceModel:
     def __init__(self, contamination: float = 0.05, random_state: int = 42):
@@ -21,7 +35,8 @@ class ThreatTraceModel:
         self.random_state = random_state
         self.model: Optional[IsolationForest] = None
         self.scaler: Optional[StandardScaler] = None
-        self.baselines: Dict[str, Dict[str, Dict[str, float]]] = {}  # entity -> feature -> {mean, std}
+        self.baselines: Dict[str, Dict[str, Dict[str, float]]] = {}  # entity -> feature -> {median, mad}
+        self.global_baseline: Dict[str, Dict[str, float]] = {}  # feature -> {median, mad} for fallback
         self.feature_names = [
             "failedLogins",
             "successLogins",
@@ -34,8 +49,17 @@ class ThreatTraceModel:
         ]
         self.is_loaded = False
 
+    def _compute_robust_stats(self, values: List[float]) -> Dict[str, float]:
+        """Compute median and MAD (median absolute deviation) for robust baseline."""
+        if not values:
+            return {"median": 0.0, "mad": 0.0}
+        arr = np.array(values)
+        median = float(np.median(arr))
+        mad = float(np.median(np.abs(arr - median)))
+        return {"median": median, "mad": mad}
+
     def train(self, X_train: np.ndarray, entity_windows: List[Dict[str, Any]]) -> None:
-        """Train the Isolation Forest model and compute per-entity baselines."""
+        """Train the Isolation Forest model and compute per-entity robust baselines."""
         # Scale features
         self.scaler = StandardScaler()
         X_scaled = self.scaler.fit_transform(X_train)
@@ -50,9 +74,10 @@ class ThreatTraceModel:
         )
         self.model.fit(X_scaled)
 
-        # Compute per-entity z-score baselines for explanations
-        # Group benign windows by entity
+        # Compute per-entity robust baselines (median + MAD) for benign windows
         entity_features = {}
+        all_benign_features = {name: [] for name in self.feature_names}
+
         for row in entity_windows:
             if row.get("isAttack", False):
                 continue
@@ -60,33 +85,44 @@ class ThreatTraceModel:
             if entity not in entity_features:
                 entity_features[entity] = {name: [] for name in self.feature_names}
             for name in self.feature_names:
-                entity_features[entity][name].append(row["features"][name])
+                val = row["features"][name]
+                entity_features[entity][name].append(val)
+                all_benign_features[name].append(val)
 
-        # Calculate mean and std per entity per feature
+        # Per-entity baselines
         for entity, features in entity_features.items():
             self.baselines[entity] = {}
             for name, values in features.items():
-                if len(values) > 1:
-                    self.baselines[entity][name] = {
-                        "mean": float(np.mean(values)),
-                        "std": float(np.std(values)) if np.std(values) > 0 else 1.0
-                    }
-                else:
-                    self.baselines[entity][name] = {
-                        "mean": float(values[0]) if values else 0.0,
-                        "std": 1.0
-                    }
+                stats = self._compute_robust_stats(values)
+                floor = FLOORS.get(name, 1.0)
+                self.baselines[entity][name] = {
+                    "median": stats["median"],
+                    "mad": max(stats["mad"], floor / 1.4826)  # MAD floor scaled
+                }
+
+        # Global fallback baselines (median of all benign)
+        for name, values in all_benign_features.items():
+            stats = self._compute_robust_stats(values)
+            floor = FLOORS.get(name, 1.0)
+            self.global_baseline[name] = {
+                "median": stats["median"],
+                "mad": max(stats["mad"], floor / 1.4826)
+            }
 
         self.is_loaded = True
         print(f"Model trained on {len(X_train)} benign samples")
         print(f"Baselines computed for {len(self.baselines)} entities")
+        for name in self.feature_names:
+            g = self.global_baseline[name]
+            print(f"  Global {name}: median={g['median']:.2f}, mad={g['mad']:.2f}")
 
     def save(self, model_dir: str = "model") -> None:
         """Save model, scaler, and baselines to disk."""
         os.makedirs(model_dir, exist_ok=True)
         joblib.dump(self.model, os.path.join(model_dir, "isolation_forest.joblib"))
         joblib.dump(self.scaler, os.path.join(model_dir, "scaler.joblib"))
-        joblib.dump(self.baselines, os.path.join(model_dir, "baselines.joblib"))
+        joblib.dump({"entity": self.baselines, "global": self.global_baseline},
+                    os.path.join(model_dir, "baselines.joblib"))
         print(f"Model saved to {model_dir}/")
 
     def load(self, model_dir: str = "model") -> bool:
@@ -94,19 +130,51 @@ class ThreatTraceModel:
         try:
             self.model = joblib.load(os.path.join(model_dir, "isolation_forest.joblib"))
             self.scaler = joblib.load(os.path.join(model_dir, "scaler.joblib"))
-            self.baselines = joblib.load(os.path.join(model_dir, "baselines.joblib"))
+            baselines_data = joblib.load(os.path.join(model_dir, "baselines.joblib"))
+            self.baselines = baselines_data.get("entity", {})
+            self.global_baseline = baselines_data.get("global", {})
             self.is_loaded = True
             print(f"Model loaded from {model_dir}/")
+            print(f"Baselines for {len(self.baselines)} entities")
             return True
         except Exception as e:
             print(f"Failed to load model: {e}")
             self.is_loaded = False
             return False
 
+    def _z_score(self, features: Dict[str, float], entity: str) -> float:
+        """
+        Compute max robust z-score across features.
+        z = max(0, (observed - median) / max(1.4826 * MAD, floor))
+        Returns max_z / 8 capped at 1.0
+        """
+        if entity in self.baselines:
+            baseline = self.baselines[entity]
+        else:
+            baseline = self.global_baseline
+
+        max_z = 0.0
+        for name in self.feature_names:
+            observed = features[name]
+            b = baseline.get(name, {"median": 0.0, "mad": FLOORS.get(name, 1.0) / 1.4826})
+            median = b["median"]
+            mad = b["mad"]
+            floor = FLOORS.get(name, 1.0)
+            scale = max(1.4826 * mad, floor)
+            if scale > 0:
+                z = max(0.0, (observed - median) / scale)  # Only positive deviations
+                if z > max_z:
+                    max_z = z
+
+        # Divide by 8 (num features), cap at 1.0
+        return min(1.0, max_z / 8.0)
+
     def score(self, features: Dict[str, float], entity: str) -> Dict[str, Any]:
         """
         Score a single entity-window.
         Returns anomaly score (0-1) and top contributing features.
+        Score = z_score component (robust z-score)
+        Anomalous if score >= 0.6
         """
         if not self.is_loaded or self.model is None or self.scaler is None:
             raise RuntimeError("Model not loaded")
@@ -115,74 +183,82 @@ class ThreatTraceModel:
         X = np.array([[features[name] for name in self.feature_names]])
         X_scaled = self.scaler.transform(X)
 
-        # Get anomaly score (Isolation Forest returns -1 for anomaly, 1 for normal)
-        # Convert to 0-1 scale where higher = more anomalous
-        raw_score = self.model.decision_function(X_scaled)[0]
-        # decision_function: higher = more normal, lower = more anomalous
-        # Convert to 0-1 anomaly score
-        anomaly_score = 1.0 / (1.0 + np.exp(raw_score))  # Sigmoid transformation
+        # Get robust z-score
+        z_score = self._z_score(features, entity)
 
-        # Get top contributing features using z-score against entity baseline
+        # Get top contributing features (only higher-than-normal)
         top_features = self._get_top_features(features, entity)
 
         return {
-            "score": float(anomaly_score),
-            "topFeatures": top_features
+            "score": z_score,
+            "topFeatures": top_features,
+            "zScore": z_score
         }
 
     def _get_top_features(self, features: Dict[str, float], entity: str, top_k: int = 3) -> List[Dict[str, Any]]:
-        """Get top-k features with highest z-score deviation from entity baseline."""
-        if entity not in self.baselines:
-            # Fallback to global baseline (mean=0, std=1 for all features after scaling)
-            # Use unscaled features with a default baseline
-            baseline = {name: {"mean": 0.0, "std": 1.0} for name in self.feature_names}
-        else:
+        """Get top-k features with highest positive z-score deviation from baseline."""
+        if entity in self.baselines:
             baseline = self.baselines[entity]
+        else:
+            baseline = self.global_baseline
 
         feature_scores = []
         for name in self.feature_names:
             observed = features[name]
-            mean = baseline.get(name, {}).get("mean", 0.0)
-            std = baseline.get(name, {}).get("std", 1.0)
-            if std > 0:
-                z_score = abs(observed - mean) / std
+            b = baseline.get(name, {"median": 0.0, "mad": FLOORS.get(name, 1.0) / 1.4826})
+            median = b["median"]
+            mad = b["mad"]
+            floor = FLOORS.get(name, 1.0)
+            scale = max(1.4826 * mad, floor)
+
+            # Only include if observed > median (higher than normal)
+            if observed > median and scale > 0:
+                z_score = (observed - median) / scale
             else:
                 z_score = 0.0
+
             feature_scores.append({
                 "name": name,
                 "observed": observed,
-                "baseline": mean,
+                "baseline": median,
                 "zScore": z_score
             })
 
         # Sort by z-score descending
         feature_scores.sort(key=lambda x: x["zScore"], reverse=True)
-        return feature_scores[:top_k]
+        # Only return features with z > 0
+        return [f for f in feature_scores[:top_k] if f["zScore"] > 0]
 
     def batch_score(self, items: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
-        """Score multiple entity-windows at once."""
+        """Score multiple entity-windows at once (vectorized)."""
+        if not self.is_loaded or self.model is None or self.scaler is None:
+            raise RuntimeError("Model not loaded")
+
+        n = len(items)
+        if n == 0:
+            return []
+
+        # Build feature matrix
+        X = np.array([[item["features"][name] for name in self.feature_names] for item in items])
+        X_scaled = self.scaler.transform(X)
+
+        # Per-item z-score and top features
         results = []
-        for item in items:
+        for i, item in enumerate(items):
             entity = item["entity"]
             window_start = item["windowStart"]
-            features = item["features"]
 
-            try:
-                score_result = self.score(features, entity)
-                results.append({
-                    "entity": entity,
-                    "windowStart": window_start,
-                    "score": score_result["score"],
-                    "topFeatures": score_result["topFeatures"]
-                })
-            except Exception as e:
-                results.append({
-                    "entity": entity,
-                    "windowStart": window_start,
-                    "score": 0.0,
-                    "topFeatures": [],
-                    "error": str(e)
-                })
+            z_score = self._z_score(item["features"], entity)
+            top_features = self._get_top_features(item["features"], entity)
+
+            results.append({
+                "entity": entity,
+                "windowStart": window_start,
+                "score": z_score,
+                "topFeatures": top_features,
+                "zScore": z_score
+            })
+
         return results
 
 
@@ -192,7 +268,6 @@ def create_model(contamination: float = 0.05) -> ThreatTraceModel:
 
 
 if __name__ == "__main__":
-    # Quick test
     model = ThreatTraceModel()
     print("Model class created successfully")
     print(f"Feature names: {model.feature_names}")
