@@ -24,8 +24,7 @@ public class DatabaseLogParser implements LogParser {
 
     @Override
     public boolean supports(String rawLog) {
-        return rawLog.contains("DB_USER=")
-                && rawLog.contains("QUERY=");
+        return rawLog != null && DATABASE_PATTERN.matcher(rawLog).find();
     }
 
     @Override

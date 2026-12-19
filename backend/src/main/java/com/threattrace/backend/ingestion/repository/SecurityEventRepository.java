@@ -13,6 +13,8 @@ public interface SecurityEventRepository extends JpaRepository<SecurityEvent, UU
 
     long countByRunId(String runId);
 
+    void deleteByRunId(String runId);
+
     Page<SecurityEvent> findByRunId(String runId, Pageable pageable);
 
     Page<SecurityEvent> findByRunIdAndSourceType(String runId, String sourceType, Pageable pageable);

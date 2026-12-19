@@ -5,6 +5,7 @@ import com.threattrace.backend.ingestion.dto.IngestEventRequest;
 import com.threattrace.backend.ingestion.entity.SecurityEvent;
 import com.threattrace.backend.ingestion.repository.SecurityEventRepository;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
 
 import java.util.List;
 
@@ -55,6 +56,16 @@ public class IngestionService {
     public List<SecurityEvent> saveAllNormalizedEvents(
             List<SecurityEvent> events
     ) {
+        return securityEventRepository.saveAll(events);
+    }
+
+    /** Replace all events for one run so replaying the same runId is idempotent. */
+    @Transactional
+    public List<SecurityEvent> replaceForRun(
+            String runId,
+            List<SecurityEvent> events
+    ) {
+        securityEventRepository.deleteByRunId(runId);
         return securityEventRepository.saveAll(events);
     }
 

@@ -27,7 +27,7 @@ public class WebLogParser implements LogParser {
 
     @Override
     public boolean supports(String rawLog) {
-        return rawLog.contains("HTTP/");
+        return rawLog != null && WEB_LOG_PATTERN.matcher(rawLog).find();
     }
 
     @Override

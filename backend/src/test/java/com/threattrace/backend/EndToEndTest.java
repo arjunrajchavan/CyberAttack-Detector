@@ -120,7 +120,11 @@ class EndToEndTest {
         IngestionController.BatchIngestionResponse second =
                 ingestion.ingestRawLogs(new RawLogBatchRequest(runId, lines));
 
+        assertEquals(lines.size(), events.search(runId, null, null, 0, 10).totalElements());
+        assertEquals(8, alerts.getAlerts(runId, null).size());
         assertEquals(1, second.incidents());
         assertEquals(1, incidents.list(runId).size());
+        assertEquals(lines.size(), stats.stats(runId).events());
+        assertEquals(8, stats.stats(runId).alerts());
     }
 }

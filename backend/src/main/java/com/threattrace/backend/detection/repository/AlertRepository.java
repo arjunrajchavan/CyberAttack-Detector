@@ -13,4 +13,6 @@ public interface AlertRepository extends JpaRepository<Alert, UUID> {
     List<Alert> findByRunIdOrderByEventTimeAsc(String runId);
 
     long countByRunId(String runId);
+
+    void deleteByRunId(String runId);
 }

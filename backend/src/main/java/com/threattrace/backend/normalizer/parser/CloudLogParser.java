@@ -24,8 +24,7 @@ public class CloudLogParser implements LogParser {
 
     @Override
     public boolean supports(String rawLog) {
-        return rawLog.contains("CLOUD_USER=")
-                && rawLog.contains("ACTION=");
+        return rawLog != null && CLOUD_PATTERN.matcher(rawLog).find();
     }
 
     @Override

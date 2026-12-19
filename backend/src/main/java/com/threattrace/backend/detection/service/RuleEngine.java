@@ -4,6 +4,7 @@ import com.threattrace.backend.detection.entity.Alert;
 import com.threattrace.backend.detection.repository.AlertRepository;
 import com.threattrace.backend.ingestion.entity.SecurityEvent;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
 
 import java.time.Duration;
 import java.util.ArrayList;
@@ -48,6 +49,13 @@ public class RuleEngine {
 
     /** Detect and save. Used by the ingest pipeline. */
     public List<Alert> evaluate(List<SecurityEvent> events) {
+        return alertRepository.saveAll(detect(events));
+    }
+
+    /** Replace all alerts for one run so replaying the same runId is idempotent. */
+    @Transactional
+    public List<Alert> replaceForRun(String runId, List<SecurityEvent> events) {
+        alertRepository.deleteByRunId(runId);
         return alertRepository.saveAll(detect(events));
     }
 

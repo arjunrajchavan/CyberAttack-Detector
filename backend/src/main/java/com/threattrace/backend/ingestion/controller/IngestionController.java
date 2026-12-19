@@ -89,9 +89,9 @@ public class IngestionController {
                 normalizerService.normalizeBatch(request.rawLogs(), runId);
 
         List<SecurityEvent> savedEvents =
-                ingestionService.saveAllNormalizedEvents(normalized.events());
+                ingestionService.replaceForRun(runId, normalized.events());
 
-        List<Alert> alerts = ruleEngine.evaluate(savedEvents);
+        List<Alert> alerts = ruleEngine.replaceForRun(runId, savedEvents);
 
         AnomalyResult anomaly = anomalyService.analyze(savedEvents);
 
