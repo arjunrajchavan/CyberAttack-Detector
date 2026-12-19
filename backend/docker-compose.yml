@@ -1,0 +1,27 @@
+services:
+  backend:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      # Spring maps these to threattrace.ml.* ; point at the Python service when it runs
+      THREATTRACE_ML_ENABLED: "true"
+      THREATTRACE_ML_URL: "http://ml:8000"
+    volumes:
+      - backend-data:/app/data
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c 'exec 3<>/dev/tcp/localhost/8080 && printf \"GET /actuator/health HTTP/1.0\\r\\n\\r\\n\" >&3 && grep -q UP <&3'"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 40s
+
+  # Uncomment and fix the build path to where the Python teammate's FastAPI service lives.
+  # If it is not running the backend still works: it switches to its built-in scorer automatically.
+  # ml:
+  #   build: ../Python-Guy/ml-service
+  #   ports:
+  #     - "8000:8000"
+
+volumes:
+  backend-data:
