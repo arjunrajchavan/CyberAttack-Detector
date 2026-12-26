@@ -1,0 +1,914 @@
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:00 ] "GET /test HTTP/1.1" 404 1779 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:00 ] "GET /backup HTTP/1.1" 302 1915 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:01 ] "GET /dev HTTP/1.1" 404 811 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:02 ] "GET /administrator HTTP/1.1" 404 1596 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:02 ] "GET /administrator HTTP/1.1" 404 354 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:02 ] "GET /health HTTP/1.1" 404 591 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:03 ] "GET /wp-login.php HTTP/1.1" 404 1743 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:03 ] "GET /metrics HTTP/1.1" 404 459 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:04 ] "GET /administrator HTTP/1.1" 404 943 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:04 ] "GET /metrics HTTP/1.1" 404 306 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:06 ] "GET /metrics HTTP/1.1" 404 607 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:06 ] "GET /wp-admin HTTP/1.1" 404 1708 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:06 ] "GET /login HTTP/1.1" 404 1016 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:07 ] "GET /wp-login.php HTTP/1.1" 404 647 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:07 ] "GET /config HTTP/1.1" 404 608 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:07 ] "GET /actuator HTTP/1.1" 404 1942 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:08 ] "GET /config HTTP/1.1" 404 790 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:09 ] "GET /dev HTTP/1.1" 404 1392 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:10 ] "GET /api HTTP/1.1" 404 1704 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:10 ] "GET /wp-admin HTTP/1.1" 404 1163 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:11 ] "GET /api HTTP/1.1" 404 203 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:11 ] "GET /config HTTP/1.1" 404 1173 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:12 ] "GET /metrics HTTP/1.1" 404 1912 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:12 ] "GET /actuator HTTP/1.1" 404 1229 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:12 ] "GET /metrics HTTP/1.1" 404 710 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:12 ] "GET /.git HTTP/1.1" 404 976 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:13 ] "GET /wp-login.php HTTP/1.1" 404 1499 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:13 ] "GET /.git HTTP/1.1" 404 1964 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:14 ] "GET /config HTTP/1.1" 404 1998 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:14 ] "GET /metrics HTTP/1.1" 404 324 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:14 ] "GET /health HTTP/1.1" 404 364 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:15 ] "GET /login HTTP/1.1" 404 1905 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:15 ] "GET /wp-admin HTTP/1.1" 404 1823 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:16 ] "GET /login HTTP/1.1" 404 1361 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:16 ] "GET /staging HTTP/1.1" 404 981 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:16 ] "GET /test HTTP/1.1" 404 243 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:16 ] "GET /staging HTTP/1.1" 404 1207 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:17 ] "GET /metrics HTTP/1.1" 404 1768 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:17 ] "GET /.env HTTP/1.1" 404 1960 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:17 ] "GET /.git HTTP/1.1" 404 919 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:17 ] "GET /.env HTTP/1.1" 404 1744 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:17 ] "GET /.git HTTP/1.1" 403 896 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:18 ] "GET /.env HTTP/1.1" 404 668 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:18 ] "GET /.env HTTP/1.1" 404 510 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:19 ] "GET /wp-admin HTTP/1.1" 404 205 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:20 ] "GET /api HTTP/1.1" 404 1546 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:20 ] "GET /phpmyadmin HTTP/1.1" 404 508 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:21 ] "GET /backup HTTP/1.1" 404 1255 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:21 ] "GET /config HTTP/1.1" 404 1674 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:23 ] "GET /.env HTTP/1.1" 404 1963 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:23 ] "GET /config HTTP/1.1" 404 1580 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:24 ] "GET /api HTTP/1.1" 404 925 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:26 ] "GET /metrics HTTP/1.1" 404 378 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:26 ] "GET /dev HTTP/1.1" 404 1797 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:26 ] "GET /wp-admin HTTP/1.1" 404 875 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:27 ] "GET /api HTTP/1.1" 404 907 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:27 ] "GET /admin HTTP/1.1" 404 838 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:28 ] "GET /phpmyadmin HTTP/1.1" 404 1485 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:29 ] "GET /metrics HTTP/1.1" 404 660 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:30 ] "GET /config HTTP/1.1" 404 660 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:30 ] "GET /config HTTP/1.1" 404 1385 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:30 ] "GET /login HTTP/1.1" 404 846 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:30 ] "GET /metrics HTTP/1.1" 404 1760 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:31 ] "GET /swagger HTTP/1.1" 404 1610 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:32 ] "GET /phpmyadmin HTTP/1.1" 404 1551 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:32 ] "GET /.env HTTP/1.1" 404 831 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:32 ] "GET /login HTTP/1.1" 404 1061 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:32 ] "GET /actuator HTTP/1.1" 404 410 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:33 ] "GET /actuator HTTP/1.1" 404 697 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:33 ] "GET /.git HTTP/1.1" 404 530 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:34 ] "GET /.git HTTP/1.1" 404 436 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:34 ] "GET /swagger HTTP/1.1" 404 1567 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:35 ] "GET /health HTTP/1.1" 404 1210 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:38 ] "GET /backup HTTP/1.1" 404 374 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:39 ] "GET /login HTTP/1.1" 404 1763 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:39 ] "GET /login HTTP/1.1" 404 331 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:39 ] "GET /config HTTP/1.1" 404 458 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:39 ] "GET /api HTTP/1.1" 404 560 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:40 ] "GET /api HTTP/1.1" 404 1421 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:40 ] "GET /swagger HTTP/1.1" 404 1907 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:40 ] "GET /administrator HTTP/1.1" 404 983 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:42 ] "GET /staging HTTP/1.1" 404 204 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:42 ] "GET /swagger HTTP/1.1" 404 461 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:46 ] "GET /.git HTTP/1.1" 404 1147 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:46 ] "GET /api HTTP/1.1" 404 1500 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:48 ] "GET /backup HTTP/1.1" 404 645 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:48 ] "GET /health HTTP/1.1" 301 1969 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:49 ] "GET /wp-login.php HTTP/1.1" 404 293 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:49 ] "GET /login HTTP/1.1" 404 1298 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:49 ] "GET /backup HTTP/1.1" 404 665 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:50 ] "GET /phpmyadmin HTTP/1.1" 404 965 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:50 ] "GET /phpmyadmin HTTP/1.1" 404 250 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:53 ] "GET /config HTTP/1.1" 404 1565 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:53 ] "GET /login HTTP/1.1" 404 741 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:54 ] "GET /staging HTTP/1.1" 404 320 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:54 ] "GET /health HTTP/1.1" 404 1169 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:54 ] "GET /dev HTTP/1.1" 404 1833 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:55 ] "GET /swagger HTTP/1.1" 404 1632 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:55 ] "GET /actuator HTTP/1.1" 404 766 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:56 ] "GET /swagger HTTP/1.1" 404 1406 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:56 ] "GET /.git HTTP/1.1" 404 1092 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:57 ] "GET /phpmyadmin HTTP/1.1" 404 1708 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:57 ] "GET /administrator HTTP/1.1" 403 440 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:59 ] "GET /health HTTP/1.1" 404 1432 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:59 ] "GET /administrator HTTP/1.1" 404 978 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:12:59 ] "GET /staging HTTP/1.1" 404 1621 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:00 ] "GET /.git HTTP/1.1" 404 1570 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:01 ] "GET /wp-admin HTTP/1.1" 404 1330 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:01 ] "GET /staging HTTP/1.1" 301 1953 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:02 ] "GET /dev HTTP/1.1" 404 783 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:03 ] "GET /wp-login.php HTTP/1.1" 404 1107 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:03 ] "GET /administrator HTTP/1.1" 404 1342 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:04 ] "GET /metrics HTTP/1.1" 404 1962 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:04 ] "GET /test HTTP/1.1" 404 437 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:05 ] "GET /dev HTTP/1.1" 404 543 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:06 ] "GET /config HTTP/1.1" 404 1920 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:06 ] "GET /test HTTP/1.1" 404 772 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:07 ] "GET /.env HTTP/1.1" 404 1694 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:07 ] "GET /phpmyadmin HTTP/1.1" 404 705 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:07 ] "GET /api HTTP/1.1" 404 1395 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:07 ] "GET /health HTTP/1.1" 404 1986 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:07 ] "GET /staging HTTP/1.1" 404 468 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:07 ] "GET /phpmyadmin HTTP/1.1" 404 914 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:08 ] "GET /test HTTP/1.1" 404 428 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:09 ] "GET /metrics HTTP/1.1" 404 1786 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:10 ] "GET /.env HTTP/1.1" 404 311 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:11 ] "GET /admin HTTP/1.1" 404 1754 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:11 ] "GET /swagger HTTP/1.1" 404 1501 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:12 ] "GET /login HTTP/1.1" 404 1669 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:12 ] "GET /administrator HTTP/1.1" 404 1905 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:12 ] "GET /actuator HTTP/1.1" 404 1180 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:13 ] "GET /login HTTP/1.1" 404 1080 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:13 ] "GET /config HTTP/1.1" 404 756 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:14 ] "GET /wp-login.php HTTP/1.1" 404 1951 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:14 ] "GET /health HTTP/1.1" 302 1050 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:15 ] "GET /api HTTP/1.1" 404 523 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:15 ] "GET /config HTTP/1.1" 404 1028 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:17 ] "GET /staging HTTP/1.1" 404 757 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:18 ] "GET /config HTTP/1.1" 404 656 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:18 ] "GET /.git HTTP/1.1" 404 672 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:18 ] "GET /backup HTTP/1.1" 404 1099 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:19 ] "GET /staging HTTP/1.1" 404 1575 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:19 ] "GET /api HTTP/1.1" 404 868 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:19 ] "GET /config HTTP/1.1" 404 1851 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:20 ] "GET /staging HTTP/1.1" 404 748 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:20 ] "GET /wp-login.php HTTP/1.1" 404 219 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:20 ] "GET /administrator HTTP/1.1" 404 1674 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:21 ] "GET /swagger HTTP/1.1" 404 1454 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:22 ] "GET /.git HTTP/1.1" 404 252 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:23 ] "GET /login HTTP/1.1" 404 1131 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:23 ] "GET /test HTTP/1.1" 404 1758 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:23 ] "GET /wp-admin HTTP/1.1" 404 1198 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:24 ] "GET /wp-login.php HTTP/1.1" 404 1252 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:24 ] "GET /.git HTTP/1.1" 404 1970 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:25 ] "GET /test HTTP/1.1" 404 1306 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:25 ] "GET /test HTTP/1.1" 404 1572 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:26 ] "GET /administrator HTTP/1.1" 404 389 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:26 ] "GET /staging HTTP/1.1" 404 1683 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:27 ] "GET /login HTTP/1.1" 404 1607 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:29 ] "GET /config HTTP/1.1" 404 1531 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:30 ] "GET /swagger HTTP/1.1" 404 754 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:32 ] "GET /swagger HTTP/1.1" 404 1648 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:32 ] "GET /wp-admin HTTP/1.1" 404 819 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:33 ] "GET /.env HTTP/1.1" 404 932 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:34 ] "GET /dev HTTP/1.1" 404 629 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:34 ] "GET /wp-login.php HTTP/1.1" 404 1236 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:37 ] "GET /administrator HTTP/1.1" 404 935 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:38 ] "GET /login HTTP/1.1" 404 721 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:39 ] "GET /.git HTTP/1.1" 404 1805 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:42 ] "GET /dev HTTP/1.1" 404 649 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:42 ] "GET /config HTTP/1.1" 404 502 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:43 ] "GET /test HTTP/1.1" 404 1839 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:43 ] "GET /backup HTTP/1.1" 404 1335 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:44 ] "GET /login HTTP/1.1" 404 393 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:44 ] "GET /actuator HTTP/1.1" 404 1185 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:44 ] "GET /actuator HTTP/1.1" 404 1337 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:44 ] "GET /swagger HTTP/1.1" 404 1611 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:45 ] "GET /actuator HTTP/1.1" 404 790 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:45 ] "GET /.env HTTP/1.1" 404 584 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:46 ] "GET /login HTTP/1.1" 404 1671 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:46 ] "GET /api HTTP/1.1" 404 877 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:47 ] "GET /staging HTTP/1.1" 404 1776 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:48 ] "GET /test HTTP/1.1" 404 769 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:48 ] "GET /api HTTP/1.1" 404 1156 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:48 ] "GET /metrics HTTP/1.1" 404 1555 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:48 ] "GET /.git HTTP/1.1" 404 290 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:48 ] "GET /config HTTP/1.1" 404 560 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:48 ] "GET /metrics HTTP/1.1" 404 877 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:50 ] "GET /wp-login.php HTTP/1.1" 404 1560 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:52 ] "GET /wp-login.php HTTP/1.1" 404 1661 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:52 ] "GET /test HTTP/1.1" 404 577 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:52 ] "GET /wp-login.php HTTP/1.1" 404 1424 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:53 ] "GET /swagger HTTP/1.1" 404 1583 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:53 ] "GET /.env HTTP/1.1" 301 746 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:54 ] "GET /phpmyadmin HTTP/1.1" 404 1064 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:56 ] "GET /admin HTTP/1.1" 404 1678 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:56 ] "GET /wp-login.php HTTP/1.1" 404 844 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:56 ] "GET /metrics HTTP/1.1" 301 985 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:57 ] "GET /metrics HTTP/1.1" 404 455 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:57 ] "GET /administrator HTTP/1.1" 404 350 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:13:58 ] "GET /staging HTTP/1.1" 404 752 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:00 ] "GET /config HTTP/1.1" 404 608 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:00 ] "GET /dev HTTP/1.1" 404 1036 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:01 ] "GET /metrics HTTP/1.1" 404 538 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:01 ] "GET /administrator HTTP/1.1" 404 1355 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:01 ] "GET /actuator HTTP/1.1" 404 1117 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:02 ] "GET /administrator HTTP/1.1" 404 1883 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:03 ] "GET /swagger HTTP/1.1" 404 1092 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:04 ] "GET /login HTTP/1.1" 404 1304 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:04 ] "GET /admin HTTP/1.1" 404 996 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:05 ] "GET /.git HTTP/1.1" 404 1932 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:05 ] "GET /administrator HTTP/1.1" 404 1087 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:08 ] "GET /metrics HTTP/1.1" 404 1211 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:11 ] "GET /admin HTTP/1.1" 404 1546 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:12 ] "GET /swagger HTTP/1.1" 404 769 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:12 ] "GET /dev HTTP/1.1" 403 1480 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:13 ] "GET /metrics HTTP/1.1" 404 1606 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:13 ] "GET /staging HTTP/1.1" 404 1122 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:15 ] "GET /metrics HTTP/1.1" 404 1419 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:16 ] "GET /api HTTP/1.1" 404 1554 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:17 ] "GET /login HTTP/1.1" 404 1236 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:17 ] "GET /actuator HTTP/1.1" 302 880 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:18 ] "GET /swagger HTTP/1.1" 404 1051 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:19 ] "GET /backup HTTP/1.1" 404 1452 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:20 ] "GET /admin HTTP/1.1" 404 822 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:20 ] "GET /phpmyadmin HTTP/1.1" 302 1097 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:21 ] "GET /backup HTTP/1.1" 404 1898 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:21 ] "GET /phpmyadmin HTTP/1.1" 404 757 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:21 ] "GET /phpmyadmin HTTP/1.1" 404 1080 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:21 ] "GET /health HTTP/1.1" 404 904 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:21 ] "GET /backup HTTP/1.1" 404 1628 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:21 ] "GET /admin HTTP/1.1" 403 390 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:21 ] "GET /metrics HTTP/1.1" 403 1132 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:23 ] "GET /api HTTP/1.1" 404 1471 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:24 ] "GET /admin HTTP/1.1" 404 371 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:24 ] "GET /.env HTTP/1.1" 404 911 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:25 ] "GET /wp-login.php HTTP/1.1" 404 375 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:25 ] "GET /backup HTTP/1.1" 404 1031 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:25 ] "GET /.env HTTP/1.1" 404 1448 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:27 ] "GET /staging HTTP/1.1" 404 1012 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:28 ] "GET /.git HTTP/1.1" 404 278 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:29 ] "GET /health HTTP/1.1" 404 847 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:29 ] "GET /admin HTTP/1.1" 404 1954 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:30 ] "GET /metrics HTTP/1.1" 404 671 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:30 ] "GET /config HTTP/1.1" 404 214 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:30 ] "GET /actuator HTTP/1.1" 301 1114 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:31 ] "GET /api HTTP/1.1" 404 265 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:31 ] "GET /config HTTP/1.1" 404 408 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:32 ] "GET /swagger HTTP/1.1" 404 1283 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:32 ] "GET /wp-login.php HTTP/1.1" 404 1582 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:32 ] "GET /.env HTTP/1.1" 404 1468 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:32 ] "GET /config HTTP/1.1" 404 1788 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:32 ] "GET /actuator HTTP/1.1" 404 796 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:33 ] "GET /test HTTP/1.1" 404 1200 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:34 ] "GET /config HTTP/1.1" 404 1199 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:35 ] "GET /api HTTP/1.1" 404 633 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:35 ] "GET /health HTTP/1.1" 404 436 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:35 ] "GET /administrator HTTP/1.1" 404 1792 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:36 ] "GET /wp-login.php HTTP/1.1" 404 1132 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:36 ] "GET /staging HTTP/1.1" 404 888 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:39 ] "GET /metrics HTTP/1.1" 404 255 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:40 ] "GET /dev HTTP/1.1" 404 1382 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:40 ] "GET /backup HTTP/1.1" 404 1923 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:40 ] "GET /config HTTP/1.1" 404 762 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:41 ] "GET /config HTTP/1.1" 301 836 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:42 ] "GET /wp-admin HTTP/1.1" 404 1293 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:42 ] "GET /.git HTTP/1.1" 404 1235 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:43 ] "GET /administrator HTTP/1.1" 404 251 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:43 ] "GET /health HTTP/1.1" 404 1447 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:43 ] "GET /.git HTTP/1.1" 404 1768 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:44 ] "GET /health HTTP/1.1" 404 1018 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:44 ] "GET /api HTTP/1.1" 404 477 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:45 ] "GET /test HTTP/1.1" 404 225 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:45 ] "GET /phpmyadmin HTTP/1.1" 404 744 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:45 ] "GET /phpmyadmin HTTP/1.1" 403 1667 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:46 ] "GET /dev HTTP/1.1" 404 1097 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:47 ] "GET /actuator HTTP/1.1" 404 1010 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:47 ] "GET /administrator HTTP/1.1" 404 324 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:47 ] "GET /admin HTTP/1.1" 404 1737 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:49 ] "GET /config HTTP/1.1" 404 1783 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:49 ] "GET /test HTTP/1.1" 404 391 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:49 ] "GET /dev HTTP/1.1" 404 1169 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:49 ] "GET /wp-login.php HTTP/1.1" 404 521 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:49 ] "GET /staging HTTP/1.1" 404 1866 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:49 ] "GET /phpmyadmin HTTP/1.1" 403 275 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:50 ] "GET /metrics HTTP/1.1" 404 813 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:50 ] "GET /staging HTTP/1.1" 404 1587 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:51 ] "GET /.git HTTP/1.1" 404 1637 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:51 ] "GET /test HTTP/1.1" 404 688 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:51 ] "GET /backup HTTP/1.1" 404 1136 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:51 ] "GET /config HTTP/1.1" 404 746 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:52 ] "GET /.git HTTP/1.1" 404 1380 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:53 ] "GET /metrics HTTP/1.1" 404 878 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:55 ] "GET /test HTTP/1.1" 404 1926 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:55 ] "GET /administrator HTTP/1.1" 404 1830 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:55 ] "GET /config HTTP/1.1" 404 741 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:56 ] "GET /wp-admin HTTP/1.1" 404 592 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:57 ] "GET /config HTTP/1.1" 404 827 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:58 ] "GET /staging HTTP/1.1" 404 1212 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:14:58 ] "GET /backup HTTP/1.1" 404 1941 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:00 ] "GET /api HTTP/1.1" 404 1348 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:00 ] "GET /backup HTTP/1.1" 404 1639 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:03 ] "GET /metrics HTTP/1.1" 404 1059 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:03 ] "GET /actuator HTTP/1.1" 404 517 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:03 ] "GET /login HTTP/1.1" 404 355 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:04 ] "GET /login HTTP/1.1" 404 945 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:05 ] "GET /health HTTP/1.1" 404 1422 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:06 ] "GET /config HTTP/1.1" 404 534 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:06 ] "GET /login HTTP/1.1" 404 1660 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:06 ] "GET /test HTTP/1.1" 404 1093 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:07 ] "GET /actuator HTTP/1.1" 404 1871 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:07 ] "GET /health HTTP/1.1" 404 1532 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:09 ] "GET /.git HTTP/1.1" 404 701 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:09 ] "GET /swagger HTTP/1.1" 404 1329 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:09 ] "GET /administrator HTTP/1.1" 404 1762 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:10 ] "GET /metrics HTTP/1.1" 404 1303 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:10 ] "GET /actuator HTTP/1.1" 403 990 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:11 ] "GET /test HTTP/1.1" 404 317 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:11 ] "GET /phpmyadmin HTTP/1.1" 404 684 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:11 ] "GET /wp-admin HTTP/1.1" 404 1460 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:11 ] "GET /metrics HTTP/1.1" 404 1838 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:12 ] "GET /staging HTTP/1.1" 404 1947 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:12 ] "GET /api HTTP/1.1" 404 716 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:12 ] "GET /swagger HTTP/1.1" 404 1367 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:14 ] "GET /config HTTP/1.1" 404 1614 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:14 ] "GET /metrics HTTP/1.1" 404 275 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:15 ] "GET /wp-admin HTTP/1.1" 404 1239 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:15 ] "GET /wp-admin HTTP/1.1" 404 1304 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:15 ] "GET /api HTTP/1.1" 404 1441 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:16 ] "GET /.env HTTP/1.1" 404 669 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:17 ] "GET /staging HTTP/1.1" 404 1971 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:18 ] "GET /api HTTP/1.1" 200 851 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:19 ] "GET /health HTTP/1.1" 404 201 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:19 ] "GET /health HTTP/1.1" 404 1192 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:20 ] "GET /actuator HTTP/1.1" 404 1853 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:20 ] "GET /swagger HTTP/1.1" 404 784 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:21 ] "GET /test HTTP/1.1" 404 1152 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:21 ] "GET /login HTTP/1.1" 404 1070 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:22 ] "GET /admin HTTP/1.1" 404 390 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:23 ] "GET /wp-admin HTTP/1.1" 404 1549 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:25 ] "GET /health HTTP/1.1" 404 1151 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:26 ] "GET /wp-admin HTTP/1.1" 404 1629 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:26 ] "GET /metrics HTTP/1.1" 404 400 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:26 ] "GET /health HTTP/1.1" 404 216 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:27 ] "GET /wp-admin HTTP/1.1" 404 1044 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:28 ] "GET /health HTTP/1.1" 404 1073 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:28 ] "GET /actuator HTTP/1.1" 404 386 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:29 ] "GET /swagger HTTP/1.1" 404 916 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:29 ] "GET /config HTTP/1.1" 404 1577 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:29 ] "GET /wp-admin HTTP/1.1" 404 837 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:30 ] "GET /.env HTTP/1.1" 404 1848 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:31 ] "GET /.git HTTP/1.1" 404 860 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:31 ] "GET /phpmyadmin HTTP/1.1" 404 346 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:32 ] "GET /metrics HTTP/1.1" 404 1113 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:33 ] "GET /dev HTTP/1.1" 404 533 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:33 ] "GET /wp-login.php HTTP/1.1" 404 1163 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:33 ] "GET /actuator HTTP/1.1" 403 699 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:34 ] "GET /admin HTTP/1.1" 404 1472 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:34 ] "GET /admin HTTP/1.1" 404 1766 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:36 ] "GET /dev HTTP/1.1" 404 1436 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:37 ] "GET /config HTTP/1.1" 404 540 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:37 ] "GET /wp-admin HTTP/1.1" 404 340 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:37 ] "GET /api HTTP/1.1" 404 1884 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:38 ] "GET /config HTTP/1.1" 404 1901 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:40 ] "GET /administrator HTTP/1.1" 404 709 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:40 ] "GET /config HTTP/1.1" 404 1026 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:40 ] "GET /administrator HTTP/1.1" 404 1794 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:40 ] "GET /actuator HTTP/1.1" 404 1121 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:40 ] "GET /api HTTP/1.1" 404 825 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:40 ] "GET /swagger HTTP/1.1" 404 345 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:41 ] "GET /.env HTTP/1.1" 404 1579 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:41 ] "GET /wp-admin HTTP/1.1" 404 1838 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:41 ] "GET /swagger HTTP/1.1" 404 572 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:42 ] "GET /metrics HTTP/1.1" 404 1146 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:43 ] "GET /.env HTTP/1.1" 404 1958 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:43 ] "GET /admin HTTP/1.1" 404 1375 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:44 ] "GET /test HTTP/1.1" 404 635 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:44 ] "GET /.git HTTP/1.1" 404 1225 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:44 ] "GET /backup HTTP/1.1" 404 690 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:44 ] "GET /.git HTTP/1.1" 404 565 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:45 ] "GET /wp-login.php HTTP/1.1" 404 2000 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:45 ] "GET /staging HTTP/1.1" 404 1176 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:45 ] "GET /staging HTTP/1.1" 404 769 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:45 ] "GET /swagger HTTP/1.1" 404 699 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:45 ] "GET /.git HTTP/1.1" 404 1338 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:45 ] "GET /actuator HTTP/1.1" 200 259 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:46 ] "GET /swagger HTTP/1.1" 404 492 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:46 ] "GET /metrics HTTP/1.1" 404 1737 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:46 ] "GET /phpmyadmin HTTP/1.1" 404 1317 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:47 ] "GET /administrator HTTP/1.1" 404 1720 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:48 ] "GET /api HTTP/1.1" 404 1302 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:49 ] "GET /wp-admin HTTP/1.1" 404 1723 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:50 ] "GET /health HTTP/1.1" 404 1124 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:50 ] "GET /backup HTTP/1.1" 404 1238 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:52 ] "GET /staging HTTP/1.1" 404 1412 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:52 ] "GET /swagger HTTP/1.1" 404 808 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:53 ] "GET /administrator HTTP/1.1" 404 1982 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:54 ] "GET /administrator HTTP/1.1" 404 1134 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:55 ] "GET /health HTTP/1.1" 404 522 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:55 ] "GET /test HTTP/1.1" 404 1476 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:56 ] "GET /staging HTTP/1.1" 404 361 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:56 ] "GET /metrics HTTP/1.1" 404 649 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:56 ] "GET /test HTTP/1.1" 404 1802 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:57 ] "GET /metrics HTTP/1.1" 404 1746 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:58 ] "GET /administrator HTTP/1.1" 404 1998 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:58 ] "GET /api HTTP/1.1" 404 1842 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:58 ] "GET /test HTTP/1.1" 301 1628 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:59 ] "GET /wp-login.php HTTP/1.1" 404 1447 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:59 ] "GET /.git HTTP/1.1" 404 618 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:59 ] "GET /wp-login.php HTTP/1.1" 404 771 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:15:59 ] "GET /health HTTP/1.1" 302 1880 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+WEB 203.0.113.45 - - [09/Dec/2026:01:16:00 ] "GET /admin HTTP/1.1" 404 436 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+AUTH 2026-12-09T01:16:26Z vpn-gw sshd[546]: Failed password for msmith from 10.0.4.21 port 11228 ssh2
+AUTH 2026-12-09T01:27:05Z vpn-gw sshd[173]: Failed password for msmith from 10.0.4.21 port 36022 ssh2
+AUTH 2026-12-09T01:30:41Z vpn-gw sshd[179]: Failed password for msmith from 10.0.4.21 port 30516 ssh2
+AUTH 2026-12-09T01:32:04Z vpn-gw sshd[672]: Failed password for msmith from 10.0.4.21 port 64614 ssh2
+AUTH 2026-12-09T01:34:39Z vpn-gw sshd[539]: Failed password for msmith from 10.0.4.21 port 47578 ssh2
+AUTH 2026-12-09T01:35:06Z vpn-gw sshd[285]: Failed password for jdoe from 203.0.113.45 port 19388 ssh2
+AUTH 2026-12-09T01:35:07Z vpn-gw sshd[309]: Failed password for jdoe from 203.0.113.45 port 29753 ssh2
+AUTH 2026-12-09T01:35:08Z vpn-gw sshd[679]: Failed password for jdoe from 203.0.113.45 port 54944 ssh2
+AUTH 2026-12-09T01:35:16Z vpn-gw sshd[278]: Failed password for jdoe from 203.0.113.45 port 27391 ssh2
+AUTH 2026-12-09T01:35:33Z vpn-gw sshd[806]: Failed password for jdoe from 203.0.113.45 port 34283 ssh2
+AUTH 2026-12-09T01:35:34Z vpn-gw sshd[693]: Failed password for jdoe from 203.0.113.45 port 33911 ssh2
+AUTH 2026-12-09T01:35:36Z vpn-gw sshd[732]: Failed password for jdoe from 203.0.113.45 port 14484 ssh2
+AUTH 2026-12-09T01:35:50Z vpn-gw sshd[720]: Failed password for jdoe from 203.0.113.45 port 58835 ssh2
+AUTH 2026-12-09T01:35:52Z vpn-gw sshd[394]: Failed password for jdoe from 203.0.113.45 port 49348 ssh2
+AUTH 2026-12-09T01:35:53Z vpn-gw sshd[229]: Failed password for jdoe from 203.0.113.45 port 58609 ssh2
+AUTH 2026-12-09T01:36:02Z vpn-gw sshd[507]: Failed password for jdoe from 203.0.113.45 port 28080 ssh2
+AUTH 2026-12-09T01:36:02Z vpn-gw sshd[590]: Failed password for jdoe from 203.0.113.45 port 65528 ssh2
+AUTH 2026-12-09T01:36:04Z vpn-gw sshd[750]: Failed password for jdoe from 203.0.113.45 port 63992 ssh2
+AUTH 2026-12-09T01:36:05Z vpn-gw sshd[587]: Failed password for jdoe from 203.0.113.45 port 39378 ssh2
+AUTH 2026-12-09T01:36:07Z vpn-gw sshd[229]: Failed password for jdoe from 203.0.113.45 port 28023 ssh2
+AUTH 2026-12-09T01:36:11Z vpn-gw sshd[245]: Failed password for jdoe from 203.0.113.45 port 58560 ssh2
+AUTH 2026-12-09T01:36:22Z vpn-gw sshd[972]: Failed password for jdoe from 203.0.113.45 port 31532 ssh2
+AUTH 2026-12-09T01:36:23Z vpn-gw sshd[378]: Failed password for jdoe from 203.0.113.45 port 39039 ssh2
+AUTH 2026-12-09T01:36:27Z vpn-gw sshd[195]: Failed password for jdoe from 203.0.113.45 port 38303 ssh2
+AUTH 2026-12-09T01:36:32Z vpn-gw sshd[544]: Failed password for jdoe from 203.0.113.45 port 16451 ssh2
+AUTH 2026-12-09T01:36:37Z vpn-gw sshd[420]: Failed password for jdoe from 203.0.113.45 port 37968 ssh2
+AUTH 2026-12-09T01:36:38Z vpn-gw sshd[862]: Failed password for jdoe from 203.0.113.45 port 58417 ssh2
+AUTH 2026-12-09T01:36:39Z vpn-gw sshd[340]: Failed password for jdoe from 203.0.113.45 port 45228 ssh2
+AUTH 2026-12-09T01:36:41Z vpn-gw sshd[953]: Failed password for jdoe from 203.0.113.45 port 42069 ssh2
+AUTH 2026-12-09T01:36:41Z vpn-gw sshd[802]: Failed password for jdoe from 203.0.113.45 port 34073 ssh2
+AUTH 2026-12-09T01:36:50Z vpn-gw sshd[602]: Failed password for jdoe from 203.0.113.45 port 56687 ssh2
+AUTH 2026-12-09T01:36:51Z vpn-gw sshd[562]: Failed password for jdoe from 203.0.113.45 port 43019 ssh2
+AUTH 2026-12-09T01:36:52Z vpn-gw sshd[776]: Failed password for jdoe from 203.0.113.45 port 11689 ssh2
+AUTH 2026-12-09T01:37:02Z vpn-gw sshd[107]: Failed password for jdoe from 203.0.113.45 port 42596 ssh2
+AUTH 2026-12-09T01:37:09Z vpn-gw sshd[614]: Failed password for jdoe from 203.0.113.45 port 48678 ssh2
+AUTH 2026-12-09T01:37:14Z vpn-gw sshd[192]: Failed password for jdoe from 203.0.113.45 port 29340 ssh2
+AUTH 2026-12-09T01:37:14Z vpn-gw sshd[115]: Failed password for jdoe from 203.0.113.45 port 33477 ssh2
+AUTH 2026-12-09T01:37:18Z vpn-gw sshd[497]: Failed password for jdoe from 203.0.113.45 port 39729 ssh2
+AUTH 2026-12-09T01:37:20Z vpn-gw sshd[743]: Failed password for jdoe from 203.0.113.45 port 16367 ssh2
+AUTH 2026-12-09T01:37:23Z vpn-gw sshd[146]: Failed password for jdoe from 203.0.113.45 port 12438 ssh2
+AUTH 2026-12-09T01:37:27Z vpn-gw sshd[519]: Failed password for jdoe from 203.0.113.45 port 52911 ssh2
+AUTH 2026-12-09T01:37:28Z vpn-gw sshd[233]: Failed password for jdoe from 203.0.113.45 port 45403 ssh2
+AUTH 2026-12-09T01:37:38Z vpn-gw sshd[176]: Failed password for jdoe from 203.0.113.45 port 40768 ssh2
+AUTH 2026-12-09T01:37:38Z vpn-gw sshd[524]: Failed password for jdoe from 203.0.113.45 port 52920 ssh2
+AUTH 2026-12-09T01:37:38Z vpn-gw sshd[772]: Failed password for jdoe from 203.0.113.45 port 41600 ssh2
+AUTH 2026-12-09T01:37:39Z vpn-gw sshd[261]: Failed password for jdoe from 203.0.113.45 port 59442 ssh2
+AUTH 2026-12-09T01:37:41Z vpn-gw sshd[478]: Failed password for jdoe from 203.0.113.45 port 30423 ssh2
+AUTH 2026-12-09T01:37:48Z vpn-gw sshd[363]: Failed password for jdoe from 203.0.113.45 port 64046 ssh2
+AUTH 2026-12-09T01:37:54Z vpn-gw sshd[279]: Failed password for jdoe from 203.0.113.45 port 15175 ssh2
+AUTH 2026-12-09T01:37:59Z vpn-gw sshd[305]: Failed password for jdoe from 203.0.113.45 port 18661 ssh2
+AUTH 2026-12-09T01:38:04Z vpn-gw sshd[379]: Failed password for jdoe from 203.0.113.45 port 56052 ssh2
+AUTH 2026-12-09T01:38:14Z vpn-gw sshd[735]: Failed password for jdoe from 203.0.113.45 port 26425 ssh2
+AUTH 2026-12-09T01:38:14Z vpn-gw sshd[225]: Failed password for jdoe from 203.0.113.45 port 64014 ssh2
+AUTH 2026-12-09T01:38:36Z vpn-gw sshd[885]: Failed password for jdoe from 203.0.113.45 port 18993 ssh2
+AUTH 2026-12-09T01:38:37Z vpn-gw sshd[757]: Failed password for jdoe from 203.0.113.45 port 51909 ssh2
+AUTH 2026-12-09T01:38:41Z vpn-gw sshd[932]: Failed password for jdoe from 203.0.113.45 port 25269 ssh2
+AUTH 2026-12-09T01:38:42Z vpn-gw sshd[554]: Failed password for jdoe from 203.0.113.45 port 39143 ssh2
+AUTH 2026-12-09T01:38:46Z vpn-gw sshd[729]: Failed password for jdoe from 203.0.113.45 port 12841 ssh2
+AUTH 2026-12-09T01:38:49Z vpn-gw sshd[967]: Failed password for jdoe from 203.0.113.45 port 17092 ssh2
+AUTH 2026-12-09T01:38:51Z vpn-gw sshd[980]: Failed password for jdoe from 203.0.113.45 port 54323 ssh2
+AUTH 2026-12-09T01:38:55Z vpn-gw sshd[721]: Failed password for jdoe from 203.0.113.45 port 62555 ssh2
+AUTH 2026-12-09T01:38:57Z vpn-gw sshd[572]: Failed password for jdoe from 203.0.113.45 port 51805 ssh2
+AUTH 2026-12-09T01:38:59Z vpn-gw sshd[582]: Failed password for jdoe from 203.0.113.45 port 11640 ssh2
+AUTH 2026-12-09T01:39:00Z vpn-gw sshd[746]: Failed password for jdoe from 203.0.113.45 port 54852 ssh2
+AUTH 2026-12-09T01:39:01Z vpn-gw sshd[975]: Failed password for jdoe from 203.0.113.45 port 33768 ssh2
+AUTH 2026-12-09T01:39:03Z vpn-gw sshd[702]: Failed password for jdoe from 203.0.113.45 port 31218 ssh2
+AUTH 2026-12-09T01:39:16Z vpn-gw sshd[917]: Failed password for jdoe from 203.0.113.45 port 21435 ssh2
+AUTH 2026-12-09T01:39:20Z vpn-gw sshd[570]: Failed password for jdoe from 203.0.113.45 port 26733 ssh2
+AUTH 2026-12-09T01:39:21Z vpn-gw sshd[396]: Failed password for jdoe from 203.0.113.45 port 31503 ssh2
+AUTH 2026-12-09T01:39:31Z vpn-gw sshd[446]: Failed password for jdoe from 203.0.113.45 port 50845 ssh2
+AUTH 2026-12-09T01:39:39Z vpn-gw sshd[320]: Failed password for jdoe from 203.0.113.45 port 59475 ssh2
+AUTH 2026-12-09T01:39:45Z vpn-gw sshd[687]: Failed password for jdoe from 203.0.113.45 port 24821 ssh2
+AUTH 2026-12-09T01:39:54Z vpn-gw sshd[332]: Failed password for jdoe from 203.0.113.45 port 58940 ssh2
+AUTH 2026-12-09T01:40:00Z vpn-gw sshd[467]: Failed password for jdoe from 203.0.113.45 port 34565 ssh2
+AUTH 2026-12-09T01:40:01Z vpn-gw sshd[564]: Failed password for jdoe from 203.0.113.45 port 43131 ssh2
+AUTH 2026-12-09T01:40:02Z vpn-gw sshd[122]: Failed password for jdoe from 203.0.113.45 port 64397 ssh2
+AUTH 2026-12-09T01:40:06Z vpn-gw sshd[129]: Failed password for jdoe from 203.0.113.45 port 13014 ssh2
+AUTH 2026-12-09T01:40:06Z vpn-gw sshd[754]: Failed password for jdoe from 203.0.113.45 port 37807 ssh2
+AUTH 2026-12-09T01:40:09Z vpn-gw sshd[303]: Failed password for jdoe from 203.0.113.45 port 35211 ssh2
+AUTH 2026-12-09T01:40:11Z vpn-gw sshd[604]: Failed password for jdoe from 203.0.113.45 port 17610 ssh2
+AUTH 2026-12-09T01:40:15Z vpn-gw sshd[146]: Failed password for jdoe from 203.0.113.45 port 24451 ssh2
+AUTH 2026-12-09T01:40:16Z vpn-gw sshd[907]: Failed password for jdoe from 203.0.113.45 port 38889 ssh2
+AUTH 2026-12-09T01:40:16Z vpn-gw sshd[447]: Failed password for jdoe from 203.0.113.45 port 33004 ssh2
+AUTH 2026-12-09T01:40:19Z vpn-gw sshd[460]: Failed password for jdoe from 203.0.113.45 port 16789 ssh2
+AUTH 2026-12-09T01:40:20Z vpn-gw sshd[781]: Failed password for jdoe from 203.0.113.45 port 26704 ssh2
+AUTH 2026-12-09T01:40:29Z vpn-gw sshd[722]: Failed password for jdoe from 203.0.113.45 port 19721 ssh2
+AUTH 2026-12-09T01:40:32Z vpn-gw sshd[915]: Failed password for jdoe from 203.0.113.45 port 13677 ssh2
+AUTH 2026-12-09T01:40:32Z vpn-gw sshd[895]: Failed password for jdoe from 203.0.113.45 port 47197 ssh2
+AUTH 2026-12-09T01:40:34Z vpn-gw sshd[865]: Failed password for jdoe from 203.0.113.45 port 37230 ssh2
+AUTH 2026-12-09T01:40:36Z vpn-gw sshd[892]: Failed password for jdoe from 203.0.113.45 port 19670 ssh2
+AUTH 2026-12-09T01:40:39Z vpn-gw sshd[990]: Failed password for jdoe from 203.0.113.45 port 16577 ssh2
+AUTH 2026-12-09T01:40:41Z vpn-gw sshd[349]: Failed password for jdoe from 203.0.113.45 port 18252 ssh2
+AUTH 2026-12-09T01:40:46Z vpn-gw sshd[923]: Failed password for jdoe from 203.0.113.45 port 17547 ssh2
+AUTH 2026-12-09T01:40:58Z vpn-gw sshd[965]: Failed password for jdoe from 203.0.113.45 port 46455 ssh2
+AUTH 2026-12-09T01:41:00Z vpn-gw sshd[324]: Failed password for jdoe from 203.0.113.45 port 51721 ssh2
+AUTH 2026-12-09T01:41:02Z vpn-gw sshd[994]: Failed password for jdoe from 203.0.113.45 port 53603 ssh2
+AUTH 2026-12-09T01:41:10Z vpn-gw sshd[625]: Failed password for jdoe from 203.0.113.45 port 48906 ssh2
+AUTH 2026-12-09T01:41:16Z vpn-gw sshd[217]: Failed password for jdoe from 203.0.113.45 port 59978 ssh2
+AUTH 2026-12-09T01:41:17Z vpn-gw sshd[788]: Failed password for jdoe from 203.0.113.45 port 59087 ssh2
+AUTH 2026-12-09T01:41:19Z vpn-gw sshd[786]: Failed password for jdoe from 203.0.113.45 port 58702 ssh2
+AUTH 2026-12-09T01:41:20Z vpn-gw sshd[210]: Failed password for jdoe from 203.0.113.45 port 54226 ssh2
+AUTH 2026-12-09T01:41:21Z vpn-gw sshd[931]: Failed password for jdoe from 203.0.113.45 port 18527 ssh2
+AUTH 2026-12-09T01:41:23Z vpn-gw sshd[256]: Failed password for jdoe from 203.0.113.45 port 55011 ssh2
+AUTH 2026-12-09T01:41:29Z vpn-gw sshd[424]: Failed password for jdoe from 203.0.113.45 port 51077 ssh2
+AUTH 2026-12-09T01:41:30Z vpn-gw sshd[685]: Failed password for jdoe from 203.0.113.45 port 33524 ssh2
+AUTH 2026-12-09T01:41:30Z vpn-gw sshd[942]: Failed password for jdoe from 203.0.113.45 port 51847 ssh2
+AUTH 2026-12-09T01:41:30Z vpn-gw sshd[711]: Failed password for jdoe from 203.0.113.45 port 44770 ssh2
+AUTH 2026-12-09T01:41:44Z vpn-gw sshd[114]: Failed password for jdoe from 203.0.113.45 port 27331 ssh2
+AUTH 2026-12-09T01:41:44Z vpn-gw sshd[713]: Failed password for jdoe from 203.0.113.45 port 13590 ssh2
+AUTH 2026-12-09T01:41:51Z vpn-gw sshd[536]: Failed password for jdoe from 203.0.113.45 port 54964 ssh2
+AUTH 2026-12-09T01:42:03Z vpn-gw sshd[447]: Failed password for jdoe from 203.0.113.45 port 64225 ssh2
+AUTH 2026-12-09T01:42:09Z vpn-gw sshd[564]: Failed password for jdoe from 203.0.113.45 port 32340 ssh2
+AUTH 2026-12-09T01:42:11Z vpn-gw sshd[638]: Failed password for jdoe from 203.0.113.45 port 17448 ssh2
+AUTH 2026-12-09T01:42:13Z vpn-gw sshd[988]: Failed password for jdoe from 203.0.113.45 port 57255 ssh2
+AUTH 2026-12-09T01:42:19Z vpn-gw sshd[965]: Failed password for jdoe from 203.0.113.45 port 46763 ssh2
+AUTH 2026-12-09T01:42:20Z vpn-gw sshd[562]: Failed password for jdoe from 203.0.113.45 port 24974 ssh2
+AUTH 2026-12-09T01:42:20Z vpn-gw sshd[213]: Failed password for jdoe from 203.0.113.45 port 28562 ssh2
+AUTH 2026-12-09T01:42:21Z vpn-gw sshd[249]: Failed password for jdoe from 203.0.113.45 port 26003 ssh2
+AUTH 2026-12-09T01:42:30Z vpn-gw sshd[202]: Failed password for jdoe from 203.0.113.45 port 44468 ssh2
+AUTH 2026-12-09T01:42:32Z vpn-gw sshd[453]: Failed password for jdoe from 203.0.113.45 port 48507 ssh2
+AUTH 2026-12-09T01:42:34Z vpn-gw sshd[270]: Failed password for jdoe from 203.0.113.45 port 55482 ssh2
+AUTH 2026-12-09T01:42:34Z vpn-gw sshd[175]: Failed password for jdoe from 203.0.113.45 port 15294 ssh2
+AUTH 2026-12-09T01:42:44Z vpn-gw sshd[508]: Failed password for jdoe from 203.0.113.45 port 37262 ssh2
+AUTH 2026-12-09T01:42:45Z vpn-gw sshd[193]: Failed password for jdoe from 203.0.113.45 port 53435 ssh2
+AUTH 2026-12-09T01:42:47Z vpn-gw sshd[115]: Failed password for jdoe from 203.0.113.45 port 57346 ssh2
+AUTH 2026-12-09T01:42:49Z vpn-gw sshd[758]: Failed password for jdoe from 203.0.113.45 port 12041 ssh2
+AUTH 2026-12-09T01:42:55Z vpn-gw sshd[817]: Failed password for jdoe from 203.0.113.45 port 29804 ssh2
+AUTH 2026-12-09T01:42:56Z vpn-gw sshd[394]: Failed password for jdoe from 203.0.113.45 port 54407 ssh2
+AUTH 2026-12-09T01:42:59Z vpn-gw sshd[177]: Failed password for jdoe from 203.0.113.45 port 19224 ssh2
+AUTH 2026-12-09T01:43:05Z vpn-gw sshd[168]: Failed password for jdoe from 203.0.113.45 port 15978 ssh2
+AUTH 2026-12-09T01:43:13Z vpn-gw sshd[925]: Failed password for jdoe from 203.0.113.45 port 29342 ssh2
+AUTH 2026-12-09T01:43:14Z vpn-gw sshd[209]: Failed password for jdoe from 203.0.113.45 port 25545 ssh2
+AUTH 2026-12-09T01:43:18Z vpn-gw sshd[639]: Failed password for jdoe from 203.0.113.45 port 53721 ssh2
+AUTH 2026-12-09T01:43:19Z vpn-gw sshd[993]: Failed password for jdoe from 203.0.113.45 port 45456 ssh2
+AUTH 2026-12-09T01:43:28Z vpn-gw sshd[952]: Failed password for jdoe from 203.0.113.45 port 28756 ssh2
+AUTH 2026-12-09T01:43:29Z vpn-gw sshd[697]: Failed password for jdoe from 203.0.113.45 port 19379 ssh2
+AUTH 2026-12-09T01:43:44Z vpn-gw sshd[216]: Failed password for jdoe from 203.0.113.45 port 32621 ssh2
+AUTH 2026-12-09T01:44:03Z vpn-gw sshd[521]: Failed password for jdoe from 203.0.113.45 port 47088 ssh2
+AUTH 2026-12-09T01:44:03Z vpn-gw sshd[613]: Failed password for jdoe from 203.0.113.45 port 27860 ssh2
+AUTH 2026-12-09T01:44:03Z vpn-gw sshd[320]: Failed password for jdoe from 203.0.113.45 port 34654 ssh2
+AUTH 2026-12-09T01:44:09Z vpn-gw sshd[226]: Failed password for jdoe from 203.0.113.45 port 39804 ssh2
+AUTH 2026-12-09T01:44:12Z vpn-gw sshd[997]: Failed password for jdoe from 203.0.113.45 port 33976 ssh2
+AUTH 2026-12-09T01:44:17Z vpn-gw sshd[760]: Failed password for jdoe from 203.0.113.45 port 33506 ssh2
+AUTH 2026-12-09T01:44:19Z vpn-gw sshd[261]: Failed password for jdoe from 203.0.113.45 port 14840 ssh2
+AUTH 2026-12-09T01:44:21Z vpn-gw sshd[829]: Failed password for jdoe from 203.0.113.45 port 31311 ssh2
+AUTH 2026-12-09T01:44:24Z vpn-gw sshd[838]: Failed password for jdoe from 203.0.113.45 port 24091 ssh2
+AUTH 2026-12-09T01:44:27Z vpn-gw sshd[312]: Failed password for jdoe from 203.0.113.45 port 48429 ssh2
+AUTH 2026-12-09T01:44:29Z vpn-gw sshd[161]: Failed password for jdoe from 203.0.113.45 port 48434 ssh2
+AUTH 2026-12-09T01:44:30Z vpn-gw sshd[474]: Failed password for jdoe from 203.0.113.45 port 15918 ssh2
+AUTH 2026-12-09T01:44:35Z vpn-gw sshd[675]: Failed password for jdoe from 203.0.113.45 port 31603 ssh2
+AUTH 2026-12-09T01:44:38Z vpn-gw sshd[310]: Failed password for jdoe from 203.0.113.45 port 14496 ssh2
+AUTH 2026-12-09T01:44:39Z vpn-gw sshd[773]: Failed password for jdoe from 203.0.113.45 port 36265 ssh2
+AUTH 2026-12-09T01:44:48Z vpn-gw sshd[402]: Failed password for jdoe from 203.0.113.45 port 55827 ssh2
+AUTH 2026-12-09T01:44:51Z vpn-gw sshd[619]: Failed password for jdoe from 203.0.113.45 port 23942 ssh2
+AUTH 2026-12-09T01:45:01Z vpn-gw sshd[860]: Failed password for jdoe from 203.0.113.45 port 57618 ssh2
+AUTH 2026-12-09T01:45:10Z vpn-gw sshd[102]: Failed password for jdoe from 203.0.113.45 port 28171 ssh2
+AUTH 2026-12-09T01:45:10Z vpn-gw sshd[186]: Failed password for jdoe from 203.0.113.45 port 13447 ssh2
+AUTH 2026-12-09T01:45:11Z vpn-gw sshd[121]: Failed password for jdoe from 203.0.113.45 port 13314 ssh2
+AUTH 2026-12-09T01:45:19Z vpn-gw sshd[540]: Failed password for jdoe from 203.0.113.45 port 16499 ssh2
+AUTH 2026-12-09T01:45:21Z vpn-gw sshd[552]: Failed password for jdoe from 203.0.113.45 port 37143 ssh2
+AUTH 2026-12-09T01:45:23Z vpn-gw sshd[773]: Failed password for jdoe from 203.0.113.45 port 64359 ssh2
+AUTH 2026-12-09T01:45:24Z vpn-gw sshd[991]: Failed password for jdoe from 203.0.113.45 port 35070 ssh2
+AUTH 2026-12-09T01:45:24Z vpn-gw sshd[326]: Failed password for jdoe from 203.0.113.45 port 52444 ssh2
+AUTH 2026-12-09T01:45:30Z vpn-gw sshd[517]: Failed password for jdoe from 203.0.113.45 port 28333 ssh2
+AUTH 2026-12-09T01:45:32Z vpn-gw sshd[150]: Failed password for jdoe from 203.0.113.45 port 54169 ssh2
+AUTH 2026-12-09T01:45:34Z vpn-gw sshd[799]: Failed password for jdoe from 203.0.113.45 port 25783 ssh2
+AUTH 2026-12-09T01:45:34Z vpn-gw sshd[674]: Failed password for jdoe from 203.0.113.45 port 31496 ssh2
+AUTH 2026-12-09T01:45:36Z vpn-gw sshd[728]: Failed password for jdoe from 203.0.113.45 port 54235 ssh2
+AUTH 2026-12-09T01:45:39Z vpn-gw sshd[748]: Failed password for jdoe from 203.0.113.45 port 48362 ssh2
+AUTH 2026-12-09T01:45:42Z vpn-gw sshd[761]: Failed password for jdoe from 203.0.113.45 port 12583 ssh2
+AUTH 2026-12-09T01:45:48Z vpn-gw sshd[820]: Failed password for jdoe from 203.0.113.45 port 16586 ssh2
+AUTH 2026-12-09T01:45:48Z vpn-gw sshd[131]: Failed password for jdoe from 203.0.113.45 port 16013 ssh2
+AUTH 2026-12-09T01:45:58Z vpn-gw sshd[670]: Failed password for jdoe from 203.0.113.45 port 11720 ssh2
+AUTH 2026-12-09T01:46:04Z vpn-gw sshd[518]: Failed password for jdoe from 203.0.113.45 port 17646 ssh2
+AUTH 2026-12-09T01:46:06Z vpn-gw sshd[998]: Failed password for jdoe from 203.0.113.45 port 60394 ssh2
+AUTH 2026-12-09T01:46:14Z vpn-gw sshd[505]: Failed password for jdoe from 203.0.113.45 port 27988 ssh2
+AUTH 2026-12-09T01:46:14Z vpn-gw sshd[633]: Failed password for jdoe from 203.0.113.45 port 29767 ssh2
+AUTH 2026-12-09T01:46:15Z vpn-gw sshd[797]: Failed password for jdoe from 203.0.113.45 port 64941 ssh2
+AUTH 2026-12-09T01:46:17Z vpn-gw sshd[534]: Failed password for jdoe from 203.0.113.45 port 41828 ssh2
+AUTH 2026-12-09T01:46:22Z vpn-gw sshd[109]: Failed password for jdoe from 203.0.113.45 port 62732 ssh2
+AUTH 2026-12-09T01:46:26Z vpn-gw sshd[225]: Failed password for jdoe from 203.0.113.45 port 36922 ssh2
+AUTH 2026-12-09T01:46:28Z vpn-gw sshd[368]: Failed password for jdoe from 203.0.113.45 port 48309 ssh2
+AUTH 2026-12-09T01:46:30Z vpn-gw sshd[979]: Failed password for jdoe from 203.0.113.45 port 44971 ssh2
+AUTH 2026-12-09T01:46:30Z vpn-gw sshd[506]: Failed password for jdoe from 203.0.113.45 port 65426 ssh2
+AUTH 2026-12-09T01:46:34Z vpn-gw sshd[873]: Failed password for jdoe from 203.0.113.45 port 57246 ssh2
+AUTH 2026-12-09T01:46:34Z vpn-gw sshd[794]: Failed password for jdoe from 203.0.113.45 port 48871 ssh2
+AUTH 2026-12-09T01:46:38Z vpn-gw sshd[911]: Failed password for jdoe from 203.0.113.45 port 21800 ssh2
+AUTH 2026-12-09T01:46:46Z vpn-gw sshd[356]: Failed password for jdoe from 203.0.113.45 port 39939 ssh2
+AUTH 2026-12-09T01:46:49Z vpn-gw sshd[507]: Failed password for jdoe from 203.0.113.45 port 52587 ssh2
+AUTH 2026-12-09T01:46:50Z vpn-gw sshd[373]: Failed password for jdoe from 203.0.113.45 port 11897 ssh2
+AUTH 2026-12-09T01:46:53Z vpn-gw sshd[653]: Failed password for jdoe from 203.0.113.45 port 37467 ssh2
+AUTH 2026-12-09T01:46:58Z vpn-gw sshd[217]: Failed password for jdoe from 203.0.113.45 port 52907 ssh2
+AUTH 2026-12-09T02:03:00Z vpn-gw sshd[864]: Accepted password for jdoe from 203.0.113.45 port 38223 ssh2
+CLOUD 2026-12-09 02:21:00 CLOUD_USER=jdoe ACTION=AddUserToGroup RESOURCE=Domain-Admins STATUS=SUCCESS
+ENDPOINT 2026-12-09 02:40:33 HOST=db-01 USER=jdoe PROCESS=ssh.exe ACTION=REMOTE_LOGIN
+ENDPOINT 2026-12-09 02:40:44 HOST=app-02 USER=jdoe PROCESS=ssh.exe ACTION=REMOTE_LOGIN
+ENDPOINT 2026-12-09 02:41:37 HOST=fs-03 USER=jdoe PROCESS=ssh.exe ACTION=REMOTE_LOGIN
+ENDPOINT 2026-12-09 02:55:58 HOST=db-01 USER=jdoe PROCESS=mimikatz.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 02:57:16 HOST=db-01 USER=jdoe PROCESS=whoami.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 02:58:00 HOST=db-01 USER=jdoe PROCESS=net.exe ACTION=PROCESS_START
+DATABASE 2026-12-09 03:30:00 DB_USER=jdoe QUERY=SELECT * FROM customers STATUS=SUCCESS ROWS=18400
+ENDPOINT 2026-12-09 03:34:00 HOST=db-01 USER=jdoe PROCESS=rclone.exe ACTION=OUTBOUND_TRANSFER
+ENDPOINT 2026-12-09 08:01:31 HOST=vpn-gw USER=henry PROCESS=word.exe ACTION=PROCESS_START
+WEB 10.0.1.12 - - [09/Dec/2026:08:03:11 ] "POST /docs HTTP/1.1" 200 1244 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+ENDPOINT 2026-12-09 08:05:08 HOST=dc-01 USER=dave PROCESS=chrome.exe ACTION=PROCESS_START
+CLOUD 2026-12-09 08:06:30 CLOUD_USER=grace ACTION=ConsoleLogin RESOURCE=s3-bucket-logs STATUS=SUCCESS
+WEB 10.0.1.12 - - [09/Dec/2026:08:08:23 ] "POST /profile HTTP/1.1" 200 770 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+DATABASE 2026-12-09 08:09:57 DB_USER=eve QUERY=SELECT name, email FROM users WHERE dept = ? STATUS=SUCCESS ROWS=18
+AUTH 2026-12-09T08:11:38Z vpn-gw sshd[928]: Accepted password for grace from 10.0.1.16 port 50067 ssh2
+ENDPOINT 2026-12-09 08:13:26 HOST=vpn-gw USER=alice PROCESS=cmd.exe ACTION=PROCESS_START
+CLOUD 2026-12-09 08:14:53 CLOUD_USER=eve ACTION=ConsoleLogin RESOURCE=iam-user-backup STATUS=SUCCESS
+ENDPOINT 2026-12-09 08:16:16 HOST=dc-01 USER=bob PROCESS=excel.exe ACTION=PROCESS_START
+AUTH 2026-12-09T08:17:54Z vpn-gw sshd[233]: Accepted password for carol from 10.0.1.12 port 45403 ssh2
+DATABASE 2026-12-09 08:19:05 DB_USER=carol QUERY=SELECT name, email FROM users WHERE dept = ? STATUS=SUCCESS ROWS=278
+CLOUD 2026-12-09 08:20:26 CLOUD_USER=bob ACTION=GetObject RESOURCE=iam-user-backup STATUS=SUCCESS
+AUTH 2026-12-09T08:21:44Z vpn-gw sshd[412]: Accepted password for eve from 10.0.1.14 port 39495 ssh2
+WEB 10.0.1.16 - - [09/Dec/2026:08:23:03 ] "GET /dashboard HTTP/1.1" 200 2378 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+WEB 10.0.1.11 - - [09/Dec/2026:08:24:26 ] "PUT /admin HTTP/1.1" 200 2095 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+CLOUD 2026-12-09 08:26:55 CLOUD_USER=frank ACTION=CreateAccessKey RESOURCE=s3-bucket-logs STATUS=SUCCESS
+CLOUD 2026-12-09 08:28:47 CLOUD_USER=eve ACTION=ConsoleLogin RESOURCE=iam-user-backup STATUS=SUCCESS
+ENDPOINT 2026-12-09 08:30:34 HOST=dc-01 USER=carol PROCESS=java.exe ACTION=PROCESS_START
+WEB 10.0.1.12 - - [09/Dec/2026:08:32:16 ] "DELETE /settings HTTP/1.1" 200 4545 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+DATABASE 2026-12-09 08:33:41 DB_USER=frank QUERY=SELECT * FROM orders WHERE user_id = ? STATUS=SUCCESS ROWS=368
+CLOUD 2026-12-09 08:35:16 CLOUD_USER=frank ACTION=CreateAccessKey RESOURCE=s3-bucket-prod STATUS=SUCCESS
+DATABASE 2026-12-09 08:36:46 DB_USER=frank QUERY=SELECT name, email FROM users WHERE dept = ? STATUS=SUCCESS ROWS=96
+AUTH 2026-12-09T08:38:59Z vpn-gw sshd[810]: Accepted password for grace from 10.0.1.16 port 27527 ssh2
+ENDPOINT 2026-12-09 08:40:35 HOST=fs-03 USER=grace PROCESS=java.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 08:42:09 HOST=dc-01 USER=bob PROCESS=excel.exe ACTION=PROCESS_START
+CLOUD 2026-12-09 08:43:35 CLOUD_USER=svc-backup ACTION=GetObject RESOURCE=s3-bucket-prod STATUS=SUCCESS
+AUTH 2026-12-09T08:45:44Z vpn-gw sshd[681]: Accepted password for frank from 10.0.1.15 port 46936 ssh2
+ENDPOINT 2026-12-09 08:47:20 HOST=fs-03 USER=dave PROCESS=firefox.exe ACTION=PROCESS_START
+WEB 10.0.1.100 - - [09/Dec/2026:08:49:08 ] "PUT /dashboard HTTP/1.1" 200 2783 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+WEB 10.0.1.10 - - [09/Dec/2026:08:50:44 ] "POST /admin HTTP/1.1" 200 4255 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+ENDPOINT 2026-12-09 08:52:37 HOST=db-01 USER=grace PROCESS=explorer.exe ACTION=PROCESS_START
+WEB 10.0.1.12 - - [09/Dec/2026:08:53:52 ] "PUT / HTTP/1.1" 304 3538 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+ENDPOINT 2026-12-09 08:55:38 HOST=vpn-gw USER=svc-backup PROCESS=svchost.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 08:57:41 HOST=web-01 USER=henry PROCESS=powershell.exe ACTION=PROCESS_START
+CLOUD 2026-12-09 08:59:01 CLOUD_USER=dave ACTION=ConsoleLogin RESOURCE=s3-bucket-logs STATUS=SUCCESS
+WEB 10.0.1.13 - - [09/Dec/2026:09:00:41 ] "PUT /api/health HTTP/1.1" 200 3223 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+DATABASE 2026-12-09 09:02:12 DB_USER=frank QUERY=SELECT * FROM customers WHERE id = ? STATUS=SUCCESS ROWS=252
+ENDPOINT 2026-12-09 09:03:28 HOST=fs-03 USER=svc-backup PROCESS=excel.exe ACTION=PROCESS_START
+AUTH 2026-12-09T09:05:10Z vpn-gw sshd[421]: Accepted password for grace from 10.0.1.16 port 30766 ssh2
+CLOUD 2026-12-09 09:06:44 CLOUD_USER=eve ACTION=ListBuckets RESOURCE=ec2-instance-web STATUS=SUCCESS
+CLOUD 2026-12-09 09:08:16 CLOUD_USER=svc-backup ACTION=GetObject RESOURCE=iam-user-backup STATUS=SUCCESS
+WEB 10.0.1.16 - - [09/Dec/2026:09:09:42 ] "POST /help HTTP/1.1" 200 757 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+AUTH 2026-12-09T09:11:12Z vpn-gw sshd[568]: Accepted password for svc-backup from 10.0.1.100 port 46745 ssh2
+AUTH 2026-12-09T09:13:28Z vpn-gw sshd[582]: Accepted password for eve from 10.0.1.14 port 41566 ssh2
+CLOUD 2026-12-09 09:15:41 CLOUD_USER=eve ACTION=ConsoleLogin RESOURCE=s3-bucket-logs STATUS=SUCCESS
+WEB 10.0.1.11 - - [09/Dec/2026:09:17:14 ] "DELETE /login HTTP/1.1" 200 2001 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+CLOUD 2026-12-09 09:18:39 CLOUD_USER=svc-backup ACTION=GetObject RESOURCE=s3-bucket-logs STATUS=SUCCESS
+WEB 10.0.1.15 - - [09/Dec/2026:09:20:59 ] "PUT /api/reports HTTP/1.1" 200 1944 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+WEB 10.0.1.15 - - [09/Dec/2026:09:22:18 ] "POST /dashboard HTTP/1.1" 200 4186 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+CLOUD 2026-12-09 09:23:58 CLOUD_USER=dave ACTION=GetObject RESOURCE=s3-bucket-logs STATUS=SUCCESS
+CLOUD 2026-12-09 09:25:17 CLOUD_USER=grace ACTION=GetObject RESOURCE=s3-bucket-prod STATUS=SUCCESS
+AUTH 2026-12-09T09:26:42Z vpn-gw sshd[635]: Accepted password for alice from 10.0.1.10 port 30733 ssh2
+WEB 10.0.1.100 - - [09/Dec/2026:09:28:15 ] "PUT /docs HTTP/1.1" 200 2335 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+ENDPOINT 2026-12-09 09:30:00 HOST=dc-01 USER=alice PROCESS=explorer.exe ACTION=PROCESS_START
+WEB 10.0.1.12 - - [09/Dec/2026:09:31:12 ] "POST /docs HTTP/1.1" 304 3924 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+DATABASE 2026-12-09 09:32:42 DB_USER=carol QUERY=SELECT * FROM orders WHERE user_id = ? STATUS=SUCCESS ROWS=290
+CLOUD 2026-12-09 09:34:43 CLOUD_USER=grace ACTION=ListBuckets RESOURCE=ec2-instance-web STATUS=SUCCESS
+WEB 10.0.1.16 - - [09/Dec/2026:09:36:05 ] "POST /.env HTTP/1.1" 200 1026 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+ENDPOINT 2026-12-09 09:37:24 HOST=dc-01 USER=alice PROCESS=powershell.exe ACTION=PROCESS_START
+CLOUD 2026-12-09 09:38:50 CLOUD_USER=henry ACTION=CreateAccessKey RESOURCE=iam-user-backup STATUS=SUCCESS
+AUTH 2026-12-09T09:40:58Z vpn-gw sshd[476]: Accepted password for eve from 10.0.1.14 port 50280 ssh2
+WEB 10.0.1.12 - - [09/Dec/2026:09:42:15 ] "POST /admin HTTP/1.1" 200 2247 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+ENDPOINT 2026-12-09 09:43:44 HOST=fs-03 USER=frank PROCESS=cmd.exe ACTION=PROCESS_START
+CLOUD 2026-12-09 09:45:15 CLOUD_USER=svc-backup ACTION=GetObject RESOURCE=s3-bucket-prod STATUS=FAILURE
+CLOUD 2026-12-09 09:47:01 CLOUD_USER=bob ACTION=CreateAccessKey RESOURCE=s3-bucket-prod STATUS=SUCCESS
+CLOUD 2026-12-09 09:48:41 CLOUD_USER=svc-backup ACTION=ConsoleLogin RESOURCE=s3-bucket-logs STATUS=SUCCESS
+CLOUD 2026-12-09 09:50:42 CLOUD_USER=dave ACTION=ListBuckets RESOURCE=iam-user-backup STATUS=SUCCESS
+WEB 10.0.1.10 - - [09/Dec/2026:09:52:00 ] "GET /api/users HTTP/1.1" 200 884 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+WEB 10.0.1.14 - - [09/Dec/2026:09:53:58 ] "DELETE /dashboard HTTP/1.1" 200 4876 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+WEB 10.0.1.10 - - [09/Dec/2026:09:55:31 ] "DELETE /profile HTTP/1.1" 200 3225 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+ENDPOINT 2026-12-09 09:57:09 HOST=web-01 USER=grace PROCESS=svchost.exe ACTION=PROCESS_START
+WEB 10.0.1.16 - - [09/Dec/2026:09:58:53 ] "DELETE /login HTTP/1.1" 404 1677 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+DATABASE 2026-12-09 10:00:51 DB_USER=grace QUERY=SELECT * FROM customers WHERE id = ? STATUS=SUCCESS ROWS=289
+DATABASE 2026-12-09 10:02:22 DB_USER=henry QUERY=SELECT * FROM orders WHERE user_id = ? STATUS=SUCCESS ROWS=53
+WEB 10.0.1.17 - - [09/Dec/2026:10:04:29 ] "POST /api/reports HTTP/1.1" 200 1979 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+AUTH 2026-12-09T10:06:15Z vpn-gw sshd[372]: Accepted password for dave from 10.0.1.13 port 44975 ssh2
+AUTH 2026-12-09T10:07:25Z vpn-gw sshd[567]: Accepted password for frank from 10.0.1.15 port 27814 ssh2
+DATABASE 2026-12-09 10:08:53 DB_USER=dave QUERY=SELECT * FROM orders WHERE user_id = ? STATUS=SUCCESS ROWS=39
+DATABASE 2026-12-09 10:10:20 DB_USER=svc-backup QUERY=SELECT * FROM orders WHERE user_id = ? STATUS=SUCCESS ROWS=348
+ENDPOINT 2026-12-09 10:12:12 HOST=dc-01 USER=carol PROCESS=word.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 10:14:12 HOST=db-01 USER=alice PROCESS=firefox.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 10:15:52 HOST=web-01 USER=alice PROCESS=java.exe ACTION=PROCESS_START
+DATABASE 2026-12-09 10:17:41 DB_USER=eve QUERY=SELECT COUNT(*) FROM products STATUS=SUCCESS ROWS=2
+ENDPOINT 2026-12-09 10:18:47 HOST=vpn-gw USER=grace PROCESS=outlook.exe ACTION=PROCESS_START
+WEB 10.0.1.16 - - [09/Dec/2026:10:20:48 ] "POST /login HTTP/1.1" 200 2519 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+CLOUD 2026-12-09 10:22:28 CLOUD_USER=frank ACTION=CreateAccessKey RESOURCE=iam-user-backup STATUS=SUCCESS
+AUTH 2026-12-09T10:24:00Z vpn-gw sshd[371]: Accepted password for alice from 10.0.1.10 port 61384 ssh2
+WEB 10.0.1.14 - - [09/Dec/2026:10:25:02 ] "POST /api/reports HTTP/1.1" 200 1667 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+ENDPOINT 2026-12-09 10:26:34 HOST=dc-01 USER=svc-backup PROCESS=chrome.exe ACTION=PROCESS_START
+WEB 10.0.1.16 - - [09/Dec/2026:10:28:01 ] "POST /login HTTP/1.1" 200 1611 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+WEB 10.0.1.10 - - [09/Dec/2026:10:29:41 ] "PUT /.env HTTP/1.1" 200 1425 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+AUTH 2026-12-09T10:31:05Z vpn-gw sshd[446]: Accepted password for dave from 10.0.1.13 port 59778 ssh2
+AUTH 2026-12-09T10:32:24Z vpn-gw sshd[241]: Accepted password for frank from 10.0.1.15 port 47670 ssh2
+DATABASE 2026-12-09 10:34:23 DB_USER=henry QUERY=UPDATE users SET last_login = ? WHERE id = ? STATUS=SUCCESS ROWS=123
+WEB 10.0.1.11 - - [09/Dec/2026:10:36:13 ] "GET /api/reports HTTP/1.1" 200 2751 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+DATABASE 2026-12-09 10:37:38 DB_USER=grace QUERY=INSERT INTO audit_log (user, action) VALUES (?, ?) STATUS=SUCCESS ROWS=323
+AUTH 2026-12-09T10:38:57Z vpn-gw sshd[435]: Accepted password for henry from 10.0.1.17 port 50178 ssh2
+WEB 10.0.1.16 - - [09/Dec/2026:10:40:24 ] "POST /login HTTP/1.1" 304 4437 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+DATABASE 2026-12-09 10:42:00 DB_USER=grace QUERY=SELECT * FROM orders WHERE user_id = ? STATUS=SUCCESS ROWS=334
+WEB 10.0.1.16 - - [09/Dec/2026:10:43:29 ] "GET /profile HTTP/1.1" 304 1943 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+ENDPOINT 2026-12-09 10:45:36 HOST=fs-03 USER=carol PROCESS=svchost.exe ACTION=PROCESS_START
+CLOUD 2026-12-09 10:47:25 CLOUD_USER=henry ACTION=ListBuckets RESOURCE=s3-bucket-prod STATUS=SUCCESS
+WEB 10.0.1.13 - - [09/Dec/2026:10:49:15 ] "PUT /profile HTTP/1.1" 200 213 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+CLOUD 2026-12-09 10:51:03 CLOUD_USER=dave ACTION=ListBuckets RESOURCE=s3-bucket-logs STATUS=SUCCESS
+AUTH 2026-12-09T10:52:43Z vpn-gw sshd[686]: Accepted password for grace from 10.0.1.16 port 55909 ssh2
+AUTH 2026-12-09T10:54:02Z vpn-gw sshd[958]: Accepted password for alice from 10.0.1.10 port 49536 ssh2
+WEB 10.0.1.100 - - [09/Dec/2026:10:55:50 ] "GET /profile HTTP/1.1" 200 3281 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+WEB 10.0.1.11 - - [09/Dec/2026:10:57:00 ] "PUT /api/health HTTP/1.1" 200 3307 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+CLOUD 2026-12-09 10:58:24 CLOUD_USER=bob ACTION=GetObject RESOURCE=ec2-instance-web STATUS=SUCCESS
+ENDPOINT 2026-12-09 10:59:43 HOST=app-02 USER=carol PROCESS=lsass.exe ACTION=PROCESS_START
+AUTH 2026-12-09T11:01:43Z vpn-gw sshd[851]: Failed password for svc-backup from 10.0.1.100 port 26306 ssh2
+ENDPOINT 2026-12-09 11:03:11 HOST=app-02 USER=dave PROCESS=java.exe ACTION=PROCESS_START
+DATABASE 2026-12-09 11:04:54 DB_USER=henry QUERY=SELECT * FROM orders WHERE user_id = ? STATUS=SUCCESS ROWS=29
+CLOUD 2026-12-09 11:06:30 CLOUD_USER=svc-backup ACTION=ConsoleLogin RESOURCE=iam-user-backup STATUS=SUCCESS
+AUTH 2026-12-09T11:08:22Z vpn-gw sshd[763]: Accepted password for grace from 10.0.1.16 port 15946 ssh2
+AUTH 2026-12-09T11:09:32Z vpn-gw sshd[292]: Accepted password for bob from 10.0.1.11 port 62108 ssh2
+AUTH 2026-12-09T11:11:39Z vpn-gw sshd[710]: Accepted password for grace from 10.0.1.16 port 21796 ssh2
+ENDPOINT 2026-12-09 11:13:23 HOST=web-01 USER=dave PROCESS=svchost.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 11:14:56 HOST=web-01 USER=dave PROCESS=outlook.exe ACTION=PROCESS_START
+CLOUD 2026-12-09 11:16:40 CLOUD_USER=carol ACTION=GetObject RESOURCE=iam-user-backup STATUS=SUCCESS
+AUTH 2026-12-09T11:18:05Z vpn-gw sshd[866]: Accepted password for eve from 10.0.1.14 port 63809 ssh2
+DATABASE 2026-12-09 11:19:45 DB_USER=eve QUERY=INSERT INTO audit_log (user, action) VALUES (?, ?) STATUS=SUCCESS ROWS=157
+DATABASE 2026-12-09 11:21:34 DB_USER=frank QUERY=INSERT INTO audit_log (user, action) VALUES (?, ?) STATUS=SUCCESS ROWS=136
+CLOUD 2026-12-09 11:23:25 CLOUD_USER=alice ACTION=CreateAccessKey RESOURCE=ec2-instance-web STATUS=SUCCESS
+WEB 10.0.1.15 - - [09/Dec/2026:11:24:53 ] "GET /api/health HTTP/1.1" 200 3321 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+DATABASE 2026-12-09 11:26:19 DB_USER=frank QUERY=SELECT COUNT(*) FROM products STATUS=SUCCESS ROWS=177
+CLOUD 2026-12-09 11:28:15 CLOUD_USER=dave ACTION=GetObject RESOURCE=iam-user-backup STATUS=SUCCESS
+AUTH 2026-12-09T11:29:52Z vpn-gw sshd[833]: Accepted password for grace from 10.0.1.16 port 32146 ssh2
+CLOUD 2026-12-09 11:31:31 CLOUD_USER=henry ACTION=GetObject RESOURCE=s3-bucket-logs STATUS=SUCCESS
+ENDPOINT 2026-12-09 11:32:59 HOST=dc-01 USER=frank PROCESS=firefox.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 11:34:44 HOST=vpn-gw USER=bob PROCESS=cmd.exe ACTION=PROCESS_START
+CLOUD 2026-12-09 11:36:16 CLOUD_USER=alice ACTION=CreateAccessKey RESOURCE=iam-user-backup STATUS=SUCCESS
+DATABASE 2026-12-09 11:37:24 DB_USER=alice QUERY=SELECT name, email FROM users WHERE dept = ? STATUS=SUCCESS ROWS=393
+ENDPOINT 2026-12-09 11:39:29 HOST=dc-01 USER=bob PROCESS=outlook.exe ACTION=PROCESS_START
+CLOUD 2026-12-09 11:41:07 CLOUD_USER=grace ACTION=CreateAccessKey RESOURCE=ec2-instance-web STATUS=SUCCESS
+ENDPOINT 2026-12-09 11:42:11 HOST=app-02 USER=bob PROCESS=code.exe ACTION=PROCESS_START
+AUTH 2026-12-09T11:43:15Z vpn-gw sshd[462]: Accepted password for frank from 10.0.1.15 port 61125 ssh2
+AUTH 2026-12-09T11:45:03Z vpn-gw sshd[532]: Accepted password for henry from 10.0.1.17 port 47775 ssh2
+DATABASE 2026-12-09 11:46:15 DB_USER=dave QUERY=SELECT * FROM sessions WHERE user = ? STATUS=SUCCESS ROWS=214
+WEB 10.0.1.14 - - [09/Dec/2026:11:47:48 ] "POST /settings HTTP/1.1" 200 2551 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+WEB 10.0.1.12 - - [09/Dec/2026:11:49:06 ] "POST /api/reports HTTP/1.1" 200 2701 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+AUTH 2026-12-09T11:50:31Z vpn-gw sshd[667]: Failed password for carol from 10.0.1.12 port 47504 ssh2
+ENDPOINT 2026-12-09 11:52:14 HOST=app-02 USER=carol PROCESS=outlook.exe ACTION=PROCESS_START
+AUTH 2026-12-09T11:53:49Z vpn-gw sshd[532]: Accepted password for eve from 10.0.1.14 port 43113 ssh2
+ENDPOINT 2026-12-09 11:55:28 HOST=db-01 USER=henry PROCESS=excel.exe ACTION=PROCESS_START
+DATABASE 2026-12-09 11:57:05 DB_USER=eve QUERY=UPDATE users SET last_login = ? WHERE id = ? STATUS=SUCCESS ROWS=154
+WEB 10.0.1.15 - - [09/Dec/2026:11:58:55 ] "PUT /api/health HTTP/1.1" 304 4100 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+AUTH 2026-12-09T12:00:45Z vpn-gw sshd[380]: Accepted password for carol from 10.0.1.12 port 12982 ssh2
+ENDPOINT 2026-12-09 12:02:31 HOST=vpn-gw USER=grace PROCESS=cmd.exe ACTION=PROCESS_START
+CLOUD 2026-12-09 12:04:08 CLOUD_USER=grace ACTION=ListBuckets RESOURCE=iam-user-backup STATUS=SUCCESS
+AUTH 2026-12-09T12:05:25Z vpn-gw sshd[892]: Accepted password for grace from 10.0.1.16 port 55735 ssh2
+ENDPOINT 2026-12-09 12:07:20 HOST=fs-03 USER=alice PROCESS=teams.exe ACTION=PROCESS_START
+DATABASE 2026-12-09 12:08:40 DB_USER=svc-backup QUERY=INSERT INTO audit_log (user, action) VALUES (?, ?) STATUS=SUCCESS ROWS=373
+AUTH 2026-12-09T12:10:55Z vpn-gw sshd[380]: Accepted password for carol from 10.0.1.12 port 16117 ssh2
+WEB 10.0.1.14 - - [09/Dec/2026:12:11:59 ] "DELETE /logout HTTP/1.1" 200 1806 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+AUTH 2026-12-09T12:13:33Z vpn-gw sshd[293]: Accepted password for alice from 10.0.1.10 port 59010 ssh2
+DATABASE 2026-12-09 12:15:22 DB_USER=carol QUERY=SELECT name, email FROM users WHERE dept = ? STATUS=SUCCESS ROWS=252
+WEB 10.0.1.100 - - [09/Dec/2026:12:17:01 ] "DELETE /dashboard HTTP/1.1" 200 1455 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+DATABASE 2026-12-09 12:18:17 DB_USER=bob QUERY=SELECT COUNT(*) FROM products STATUS=SUCCESS ROWS=390
+AUTH 2026-12-09T12:20:37Z vpn-gw sshd[904]: Failed password for grace from 10.0.1.16 port 12110 ssh2
+ENDPOINT 2026-12-09 12:21:59 HOST=app-02 USER=grace PROCESS=teams.exe ACTION=PROCESS_START
+CLOUD 2026-12-09 12:23:37 CLOUD_USER=bob ACTION=CreateAccessKey RESOURCE=iam-user-backup STATUS=FAILURE
+WEB 10.0.1.17 - - [09/Dec/2026:12:25:08 ] "PUT /docs HTTP/1.1" 200 427 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+ENDPOINT 2026-12-09 12:26:48 HOST=db-01 USER=frank PROCESS=code.exe ACTION=PROCESS_START
+CLOUD 2026-12-09 12:29:20 CLOUD_USER=frank ACTION=GetObject RESOURCE=ec2-instance-web STATUS=SUCCESS
+WEB 10.0.1.10 - - [09/Dec/2026:12:31:01 ] "DELETE /help HTTP/1.1" 200 1839 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+CLOUD 2026-12-09 12:33:16 CLOUD_USER=frank ACTION=ConsoleLogin RESOURCE=s3-bucket-prod STATUS=FAILURE
+AUTH 2026-12-09T12:35:00Z vpn-gw sshd[195]: Accepted password for carol from 10.0.1.12 port 24725 ssh2
+AUTH 2026-12-09T12:36:39Z vpn-gw sshd[857]: Accepted password for grace from 10.0.1.16 port 16503 ssh2
+ENDPOINT 2026-12-09 12:38:36 HOST=fs-03 USER=bob PROCESS=firefox.exe ACTION=PROCESS_START
+AUTH 2026-12-09T12:39:51Z vpn-gw sshd[108]: Accepted password for svc-backup from 10.0.1.100 port 53769 ssh2
+AUTH 2026-12-09T12:41:19Z vpn-gw sshd[924]: Accepted password for henry from 10.0.1.17 port 62910 ssh2
+CLOUD 2026-12-09 12:42:44 CLOUD_USER=eve ACTION=ListBuckets RESOURCE=s3-bucket-prod STATUS=SUCCESS
+ENDPOINT 2026-12-09 12:44:19 HOST=db-01 USER=svc-backup PROCESS=teams.exe ACTION=PROCESS_START
+AUTH 2026-12-09T12:45:38Z vpn-gw sshd[892]: Accepted password for svc-backup from 10.0.1.100 port 63754 ssh2
+ENDPOINT 2026-12-09 12:46:56 HOST=dc-01 USER=bob PROCESS=lsass.exe ACTION=PROCESS_START
+AUTH 2026-12-09T12:48:47Z vpn-gw sshd[339]: Accepted password for henry from 10.0.1.17 port 44996 ssh2
+DATABASE 2026-12-09 12:50:30 DB_USER=frank QUERY=SELECT * FROM customers WHERE id = ? STATUS=SUCCESS ROWS=164
+ENDPOINT 2026-12-09 12:52:52 HOST=vpn-gw USER=alice PROCESS=chrome.exe ACTION=PROCESS_START
+CLOUD 2026-12-09 12:54:08 CLOUD_USER=frank ACTION=GetObject RESOURCE=s3-bucket-prod STATUS=SUCCESS
+WEB 10.0.1.11 - - [09/Dec/2026:12:55:45 ] "DELETE /login HTTP/1.1" 200 2325 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+DATABASE 2026-12-09 12:57:24 DB_USER=dave QUERY=SELECT * FROM orders WHERE user_id = ? STATUS=SUCCESS ROWS=52
+DATABASE 2026-12-09 12:58:59 DB_USER=carol QUERY=SELECT name, email FROM users WHERE dept = ? STATUS=SUCCESS ROWS=169
+CLOUD 2026-12-09 13:00:27 CLOUD_USER=eve ACTION=ConsoleLogin RESOURCE=iam-user-backup STATUS=SUCCESS
+ENDPOINT 2026-12-09 13:01:57 HOST=app-02 USER=frank PROCESS=java.exe ACTION=PROCESS_START
+CLOUD 2026-12-09 13:03:55 CLOUD_USER=grace ACTION=ListBuckets RESOURCE=iam-user-backup STATUS=SUCCESS
+AUTH 2026-12-09T13:05:20Z vpn-gw sshd[756]: Accepted password for henry from 10.0.1.17 port 22789 ssh2
+CLOUD 2026-12-09 13:06:58 CLOUD_USER=svc-backup ACTION=CreateAccessKey RESOURCE=ec2-instance-web STATUS=SUCCESS
+WEB 10.0.1.15 - - [09/Dec/2026:13:09:02 ] "PUT /login HTTP/1.1" 200 685 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+ENDPOINT 2026-12-09 13:10:39 HOST=app-02 USER=dave PROCESS=teams.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 13:12:02 HOST=vpn-gw USER=bob PROCESS=powershell.exe ACTION=PROCESS_START
+AUTH 2026-12-09T13:13:52Z vpn-gw sshd[541]: Accepted password for bob from 10.0.1.11 port 61400 ssh2
+AUTH 2026-12-09T13:15:19Z vpn-gw sshd[776]: Accepted password for frank from 10.0.1.15 port 44160 ssh2
+AUTH 2026-12-09T13:17:24Z vpn-gw sshd[552]: Failed password for henry from 10.0.1.17 port 25321 ssh2
+ENDPOINT 2026-12-09 13:19:18 HOST=dc-01 USER=carol PROCESS=code.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 13:21:07 HOST=fs-03 USER=alice PROCESS=firefox.exe ACTION=PROCESS_START
+WEB 10.0.1.12 - - [09/Dec/2026:13:22:45 ] "POST /api/reports HTTP/1.1" 200 3487 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+DATABASE 2026-12-09 13:24:44 DB_USER=grace QUERY=SELECT COUNT(*) FROM products STATUS=SUCCESS ROWS=86
+AUTH 2026-12-09T13:25:55Z vpn-gw sshd[278]: Accepted password for alice from 10.0.1.10 port 39962 ssh2
+DATABASE 2026-12-09 13:27:43 DB_USER=bob QUERY=DELETE FROM temp_files WHERE created < ? STATUS=SUCCESS ROWS=150
+CLOUD 2026-12-09 13:28:54 CLOUD_USER=bob ACTION=ListBuckets RESOURCE=ec2-instance-web STATUS=SUCCESS
+DATABASE 2026-12-09 13:30:14 DB_USER=svc-backup QUERY=SELECT * FROM customers WHERE id = ? STATUS=SUCCESS ROWS=120
+DATABASE 2026-12-09 13:32:00 DB_USER=bob QUERY=SELECT * FROM sessions WHERE user = ? STATUS=SUCCESS ROWS=279
+AUTH 2026-12-09T13:33:50Z vpn-gw sshd[174]: Accepted password for alice from 10.0.1.10 port 60839 ssh2
+CLOUD 2026-12-09 13:35:31 CLOUD_USER=svc-backup ACTION=ConsoleLogin RESOURCE=ec2-instance-web STATUS=SUCCESS
+CLOUD 2026-12-09 13:36:34 CLOUD_USER=henry ACTION=ConsoleLogin RESOURCE=s3-bucket-logs STATUS=FAILURE
+WEB 10.0.1.14 - - [09/Dec/2026:13:38:21 ] "DELETE /api/health HTTP/1.1" 200 528 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+WEB 10.0.1.10 - - [09/Dec/2026:13:40:01 ] "PUT /api/reports HTTP/1.1" 200 3439 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+WEB 10.0.1.15 - - [09/Dec/2026:13:41:29 ] "DELETE /.env HTTP/1.1" 200 1545 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+ENDPOINT 2026-12-09 13:43:01 HOST=db-01 USER=frank PROCESS=firefox.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 13:44:24 HOST=app-02 USER=eve PROCESS=firefox.exe ACTION=PROCESS_START
+AUTH 2026-12-09T13:46:13Z vpn-gw sshd[255]: Accepted password for henry from 10.0.1.17 port 36981 ssh2
+WEB 10.0.1.100 - - [09/Dec/2026:13:47:57 ] "PUT /help HTTP/1.1" 200 3656 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+CLOUD 2026-12-09 13:49:31 CLOUD_USER=dave ACTION=ConsoleLogin RESOURCE=s3-bucket-logs STATUS=SUCCESS
+ENDPOINT 2026-12-09 13:51:21 HOST=fs-03 USER=frank PROCESS=java.exe ACTION=PROCESS_START
+DATABASE 2026-12-09 13:53:07 DB_USER=eve QUERY=SELECT * FROM customers WHERE id = ? STATUS=SUCCESS ROWS=209
+CLOUD 2026-12-09 13:54:32 CLOUD_USER=alice ACTION=ListBuckets RESOURCE=s3-bucket-logs STATUS=SUCCESS
+AUTH 2026-12-09T13:55:40Z vpn-gw sshd[550]: Accepted password for henry from 10.0.1.17 port 14475 ssh2
+AUTH 2026-12-09T13:56:51Z vpn-gw sshd[514]: Accepted password for henry from 10.0.1.17 port 60816 ssh2
+DATABASE 2026-12-09 13:58:00 DB_USER=frank QUERY=SELECT * FROM orders WHERE user_id = ? STATUS=SUCCESS ROWS=106
+ENDPOINT 2026-12-09 13:59:25 HOST=fs-03 USER=dave PROCESS=python.exe ACTION=PROCESS_START
+DATABASE 2026-12-09 14:00:53 DB_USER=frank QUERY=SELECT name, email FROM users WHERE dept = ? STATUS=SUCCESS ROWS=371
+DATABASE 2026-12-09 14:02:18 DB_USER=bob QUERY=DELETE FROM temp_files WHERE created < ? STATUS=SUCCESS ROWS=345
+WEB 10.0.1.17 - - [09/Dec/2026:14:03:43 ] "POST /api/users HTTP/1.1" 200 3526 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+ENDPOINT 2026-12-09 14:05:11 HOST=web-01 USER=bob PROCESS=firefox.exe ACTION=PROCESS_START
+CLOUD 2026-12-09 14:06:53 CLOUD_USER=eve ACTION=CreateAccessKey RESOURCE=s3-bucket-logs STATUS=SUCCESS
+ENDPOINT 2026-12-09 14:08:20 HOST=vpn-gw USER=dave PROCESS=lsass.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 14:09:55 HOST=app-02 USER=alice PROCESS=code.exe ACTION=PROCESS_START
+AUTH 2026-12-09T14:11:44Z vpn-gw sshd[438]: Accepted password for frank from 10.0.1.15 port 61693 ssh2
+WEB 10.0.1.100 - - [09/Dec/2026:14:13:26 ] "PUT /api/reports HTTP/1.1" 200 1230 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+ENDPOINT 2026-12-09 14:14:31 HOST=vpn-gw USER=bob PROCESS=code.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 14:15:58 HOST=dc-01 USER=frank PROCESS=cmd.exe ACTION=PROCESS_START
+WEB 10.0.1.14 - - [09/Dec/2026:14:17:29 ] "PUT /settings HTTP/1.1" 200 2879 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+ENDPOINT 2026-12-09 14:19:25 HOST=web-01 USER=eve PROCESS=svchost.exe ACTION=PROCESS_START
+DATABASE 2026-12-09 14:20:59 DB_USER=frank QUERY=SELECT name, email FROM users WHERE dept = ? STATUS=SUCCESS ROWS=241
+WEB 10.0.1.100 - - [09/Dec/2026:14:22:48 ] "POST /login HTTP/1.1" 304 2484 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+AUTH 2026-12-09T14:24:21Z vpn-gw sshd[364]: Accepted password for alice from 10.0.1.10 port 63267 ssh2
+DATABASE 2026-12-09 14:25:47 DB_USER=svc-backup QUERY=DELETE FROM temp_files WHERE created < ? STATUS=SUCCESS ROWS=178
+WEB 10.0.1.13 - - [09/Dec/2026:14:27:07 ] "POST /api/reports HTTP/1.1" 200 2849 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+AUTH 2026-12-09T14:28:29Z vpn-gw sshd[476]: Accepted password for frank from 10.0.1.15 port 62724 ssh2
+WEB 10.0.1.15 - - [09/Dec/2026:14:29:55 ] "DELETE /logout HTTP/1.1" 200 3358 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+AUTH 2026-12-09T14:30:58Z vpn-gw sshd[147]: Accepted password for frank from 10.0.1.15 port 12615 ssh2
+AUTH 2026-12-09T14:32:41Z vpn-gw sshd[418]: Accepted password for eve from 10.0.1.14 port 48251 ssh2
+AUTH 2026-12-09T14:34:05Z vpn-gw sshd[764]: Accepted password for henry from 10.0.1.17 port 52681 ssh2
+CLOUD 2026-12-09 14:35:45 CLOUD_USER=carol ACTION=GetObject RESOURCE=ec2-instance-web STATUS=SUCCESS
+AUTH 2026-12-09T14:37:57Z vpn-gw sshd[144]: Accepted password for alice from 10.0.1.10 port 26741 ssh2
+ENDPOINT 2026-12-09 14:39:36 HOST=dc-01 USER=alice PROCESS=powershell.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 14:41:12 HOST=dc-01 USER=dave PROCESS=outlook.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 14:42:54 HOST=db-01 USER=frank PROCESS=firefox.exe ACTION=PROCESS_START
+WEB 10.0.1.13 - - [09/Dec/2026:14:44:39 ] "DELETE /settings HTTP/1.1" 304 3322 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+DATABASE 2026-12-09 14:46:45 DB_USER=dave QUERY=INSERT INTO audit_log (user, action) VALUES (?, ?) STATUS=ERROR ROWS=335
+ENDPOINT 2026-12-09 14:48:39 HOST=app-02 USER=henry PROCESS=cmd.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 14:49:40 HOST=dc-01 USER=svc-backup PROCESS=teams.exe ACTION=PROCESS_START
+ENDPOINT 2026-12-09 14:51:12 HOST=db-01 USER=svc-backup PROCESS=firefox.exe ACTION=PROCESS_START
+CLOUD 2026-12-09 14:53:39 CLOUD_USER=frank ACTION=CreateAccessKey RESOURCE=s3-bucket-logs STATUS=FAILURE
+AUTH 2026-12-09T14:54:51Z vpn-gw sshd[192]: Accepted password for dave from 10.0.1.13 port 61818 ssh2
+WEB 10.0.1.14 - - [09/Dec/2026:14:56:24 ] "POST /api/health HTTP/1.1" 200 3630 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+CLOUD 2026-12-09 14:57:40 CLOUD_USER=bob ACTION=GetObject RESOURCE=ec2-instance-web STATUS=SUCCESS
+CLOUD 2026-12-09 14:59:14 CLOUD_USER=bob ACTION=ConsoleLogin RESOURCE=iam-user-backup STATUS=SUCCESS
+ENDPOINT 2026-12-09 15:00:51 HOST=dc-01 USER=alice PROCESS=word.exe ACTION=PROCESS_START
+WEB 10.0.1.15 - - [09/Dec/2026:15:01:55 ] "DELETE /dashboard HTTP/1.1" 200 4529 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+AUTH 2026-12-09T15:03:12Z vpn-gw sshd[335]: Accepted password for carol from 10.0.1.12 port 22002 ssh2
+AUTH 2026-12-09T15:04:36Z vpn-gw sshd[154]: Accepted password for grace from 10.0.1.16 port 19943 ssh2
+ENDPOINT 2026-12-09 15:05:47 HOST=vpn-gw USER=eve PROCESS=powershell.exe ACTION=PROCESS_START
+AUTH 2026-12-09T15:07:29Z vpn-gw sshd[816]: Accepted password for eve from 10.0.1.14 port 36378 ssh2
+CLOUD 2026-12-09 15:09:11 CLOUD_USER=dave ACTION=ListBuckets RESOURCE=s3-bucket-prod STATUS=FAILURE
+AUTH 2026-12-09T15:10:14Z vpn-gw sshd[758]: Accepted password for carol from 10.0.1.12 port 28403 ssh2
+ENDPOINT 2026-12-09 15:11:32 HOST=vpn-gw USER=carol PROCESS=teams.exe ACTION=PROCESS_START
+WEB 10.0.1.16 - - [09/Dec/2026:15:13:14 ] "GET /dashboard HTTP/1.1" 200 3838 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+WEB 10.0.1.12 - - [09/Dec/2026:15:14:35 ] "DELETE /settings HTTP/1.1" 200 703 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+AUTH 2026-12-09T15:15:55Z vpn-gw sshd[553]: Accepted password for eve from 10.0.1.14 port 62954 ssh2
+AUTH 2026-12-09T15:17:12Z vpn-gw sshd[246]: Failed password for svc-backup from 10.0.1.100 port 39211 ssh2
+AUTH 2026-12-09T15:19:23Z vpn-gw sshd[259]: Accepted password for bob from 10.0.1.11 port 29894 ssh2
+WEB 10.0.1.17 - - [09/Dec/2026:15:20:48 ] "POST /.env HTTP/1.1" 200 2138 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+CLOUD 2026-12-09 15:22:37 CLOUD_USER=alice ACTION=ConsoleLogin RESOURCE=iam-user-backup STATUS=SUCCESS
+ENDPOINT 2026-12-09 15:24:06 HOST=dc-01 USER=svc-backup PROCESS=excel.exe ACTION=PROCESS_START
+CLOUD 2026-12-09 15:25:26 CLOUD_USER=dave ACTION=ConsoleLogin RESOURCE=s3-bucket-prod STATUS=SUCCESS
+DATABASE 2026-12-09 15:27:16 DB_USER=frank QUERY=SELECT * FROM customers WHERE id = ? STATUS=SUCCESS ROWS=99
+ENDPOINT 2026-12-09 15:28:35 HOST=web-01 USER=alice PROCESS=svchost.exe ACTION=PROCESS_START
+AUTH 2026-12-09T15:29:44Z vpn-gw sshd[773]: Accepted password for carol from 10.0.1.12 port 58774 ssh2
+DATABASE 2026-12-09 15:31:00 DB_USER=svc-backup QUERY=DELETE FROM temp_files WHERE created < ? STATUS=SUCCESS ROWS=150
+CLOUD 2026-12-09 15:32:23 CLOUD_USER=carol ACTION=ListBuckets RESOURCE=s3-bucket-prod STATUS=SUCCESS
+ENDPOINT 2026-12-09 15:34:24 HOST=web-01 USER=henry PROCESS=powershell.exe ACTION=PROCESS_START
+AUTH 2026-12-09T15:35:41Z vpn-gw sshd[445]: Accepted password for dave from 10.0.1.13 port 26864 ssh2
+ENDPOINT 2026-12-09 15:37:16 HOST=fs-03 USER=dave PROCESS=svchost.exe ACTION=PROCESS_START
+CLOUD 2026-12-09 15:38:42 CLOUD_USER=bob ACTION=ListBuckets RESOURCE=iam-user-backup STATUS=SUCCESS
+WEB 10.0.1.14 - - [09/Dec/2026:15:40:11 ] "PUT /help HTTP/1.1" 200 2524 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+AUTH 2026-12-09T15:41:16Z vpn-gw sshd[319]: Accepted password for frank from 10.0.1.15 port 23242 ssh2
+AUTH 2026-12-09T15:43:06Z vpn-gw sshd[463]: Accepted password for carol from 10.0.1.12 port 34878 ssh2
+WEB 10.0.1.12 - - [09/Dec/2026:15:44:30 ] "PUT /api/users HTTP/1.1" 200 1802 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+WEB 10.0.1.100 - - [09/Dec/2026:15:46:07 ] "POST /logout HTTP/1.1" 200 2877 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+DATABASE 2026-12-09 15:47:37 DB_USER=bob QUERY=DELETE FROM temp_files WHERE created < ? STATUS=SUCCESS ROWS=276
+ENDPOINT 2026-12-09 15:48:58 HOST=fs-03 USER=alice PROCESS=word.exe ACTION=PROCESS_START
+AUTH 2026-12-09T15:50:41Z vpn-gw sshd[510]: Accepted password for carol from 10.0.1.12 port 23112 ssh2
+WEB 10.0.1.17 - - [09/Dec/2026:15:51:48 ] "GET /admin HTTP/1.1" 200 950 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+WEB 10.0.1.100 - - [09/Dec/2026:15:55:24 ] "GET /.env HTTP/1.1" 200 2330 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+CLOUD 2026-12-09 15:56:55 CLOUD_USER=dave ACTION=CreateAccessKey RESOURCE=iam-user-backup STATUS=SUCCESS
+ENDPOINT 2026-12-09 15:58:44 HOST=db-01 USER=svc-backup PROCESS=chrome.exe ACTION=PROCESS_START
+WEB 10.0.1.11 - - [09/Dec/2026:15:59:58 ] "PUT /api/health HTTP/1.1" 200 2969 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"

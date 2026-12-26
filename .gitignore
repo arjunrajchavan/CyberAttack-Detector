@@ -1,0 +1,73 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+**/.envrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# JavaScript dependencies and generated output
+**/node_modules/
+**/dist/
+**/.vite/
+**/coverage/
+
+# Python environments, bytecode, and test caches
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+**/.pytest_cache/
+**/.mypy_cache/
+
+# Java and Maven build output
+**/target/
+**/build/
+
+# Local database and runtime state
+ThreatTrace-Backend-Complete/backend/data/
+**/Python-Guy/simulator/data/
+CyberAttack-Detector-main (2)/CyberAttack-Detector-main/Python-Guy/ml-service/model/calibration.joblib
+*.mv.db
+*.trace.db
+*.lock.db
+*.sqlite
+*.sqlite3
+
+# Logs and temporary files
+*.log
+*.log.*
+*.tmp
+*.temp
+*.pid
+npm-debug.log*
+
+# Archives and downloaded bundles
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local Claude configuration
+.claude/
+**/.claude/
+
+# Additional local environments
+env/
+**/env/
+.venv/
+**/.venv/
+venv/
+**/venv/

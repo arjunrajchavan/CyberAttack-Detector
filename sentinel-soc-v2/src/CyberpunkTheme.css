@@ -1,0 +1,854 @@
+.app-shell.theme-cyberpunk,
+.particle-topology[data-theme='cyberpunk'] {
+  --cyber-bg: #0a0614;
+  --cyber-bg-raised: #12062c;
+  --cyber-cyan: #05d9e8;
+  --cyber-magenta: #ff2a6d;
+  --cyber-yellow: #f9f002;
+  --cyber-purple: #7b2cff;
+  --cyber-text: #e6f8ff;
+  --cyber-muted: #9a8cc4;
+  --cyber-line: rgba(5, 217, 232, 0.36);
+  --cyber-line-soft: rgba(5, 217, 232, 0.18);
+  --cyber-panel: rgba(18, 6, 44, 0.9);
+  --cyber-panel-deep: rgba(10, 6, 20, 0.96);
+  --cyber-font-ui: 'Rajdhani', 'DM Sans', system-ui, sans-serif;
+  --cyber-font-display: 'Orbitron', 'Rajdhani', 'DM Sans', sans-serif;
+  --cyber-panel-cut: 16px;
+  --cyber-card-cut: 9px;
+  --muted: var(--cyber-muted);
+  --line: var(--cyber-line-soft);
+  color-scheme: dark;
+}
+
+.particle-topology[data-theme='cyberpunk'] {
+  background:
+    radial-gradient(ellipse at 15% 0%, rgba(255, 42, 109, 0.2), transparent 55%),
+    radial-gradient(ellipse at 95% 35%, rgba(5, 217, 232, 0.16), transparent 54%),
+    linear-gradient(160deg, var(--cyber-bg), var(--cyber-bg-raised));
+}
+
+.particle-topology[data-theme='cyberpunk']::before {
+  position: absolute;
+  z-index: 0;
+  inset: 20% -20% -42%;
+  background-image:
+    linear-gradient(rgba(5, 217, 232, 0.15) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(5, 217, 232, 0.13) 1px, transparent 1px);
+  background-size: 44px 44px;
+  content: '';
+  mask-image: linear-gradient(to bottom, transparent 4%, #000 26%, #000 88%, transparent);
+  transform: perspective(520px) rotateX(58deg) scale(1.55);
+  transform-origin: center bottom;
+  pointer-events: none;
+}
+
+.particle-topology[data-theme='cyberpunk']::after {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  background:
+    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.1) 0 1px, transparent 1px 4px),
+    radial-gradient(ellipse at 50% 40%, transparent 36%, rgba(4, 2, 12, 0.42) 100%);
+  content: '';
+  pointer-events: none;
+}
+
+.particle-topology[data-theme='cyberpunk'] .particle-topology-wave {
+  display: none;
+}
+
+.particle-topology[data-theme='cyberpunk'] .particle-topology-waves::after {
+  background: none;
+}
+
+.particle-topology[data-theme='cyberpunk'] .particle-topology-scene {
+  filter: hue-rotate(-48deg) saturate(1.18) brightness(0.94);
+  opacity: 0.9;
+}
+
+.app-shell.theme-cyberpunk {
+  min-height: 100vh;
+  color: var(--cyber-text);
+  font-family: var(--cyber-font-ui);
+  font-size: 16px;
+  background:
+    radial-gradient(ellipse at 15% 0%, rgba(255, 42, 109, 0.1), transparent 48%),
+    radial-gradient(ellipse at 96% 28%, rgba(5, 217, 232, 0.08), transparent 48%),
+    linear-gradient(180deg, rgba(10, 6, 20, 0.15), rgba(10, 6, 20, 0.34));
+}
+
+.app-shell.theme-cyberpunk :is(
+  p, span, div, label, small, td, th, dd, dt, button, input, select, textarea,
+  li, strong, b, time
+) {
+  font-family: var(--cyber-font-ui);
+}
+
+.app-shell.theme-cyberpunk :is(h1, h2, h3, h4) {
+  color: var(--cyber-text);
+  font-family: var(--cyber-font-display);
+  font-weight: 600;
+  letter-spacing: 0.015em;
+}
+
+.app-shell.theme-cyberpunk .page-heading h1 {
+  font-size: clamp(1.3rem, 2vw, 1.8rem);
+  line-height: 1.25;
+  text-shadow: 1px 0 rgba(255, 42, 109, 0.58), -1px 0 rgba(5, 217, 232, 0.58);
+}
+
+.app-shell.theme-cyberpunk :is(.section-head h2, .incident-summary-heading h2, .alert-modal-header h2, .log-event-modal-header h2) {
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.app-shell.theme-cyberpunk .eyebrow {
+  color: var(--cyber-cyan);
+  font-family: var(--cyber-font-ui);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+}
+
+.app-shell.theme-cyberpunk .subtle,
+.app-shell.theme-cyberpunk :is(.history-result-count, .history-search, .history-filter, .log-explorer-search, .log-explorer-filter, .log-pagination, .setting-row small) {
+  color: var(--cyber-muted);
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+.app-shell.theme-cyberpunk .brand {
+  color: var(--cyber-cyan);
+  font-family: var(--cyber-font-display);
+  font-size: 0.9rem;
+  letter-spacing: 0.12em;
+  text-shadow: 0 0 12px rgba(5, 217, 232, 0.34);
+}
+
+.app-shell.theme-cyberpunk .brand small {
+  color: var(--cyber-muted);
+  font-family: var(--cyber-font-ui);
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+}
+
+.app-shell.theme-cyberpunk .brand-mark {
+  border: 1px solid var(--cyber-cyan);
+  border-radius: 2px 9px 2px 9px;
+  background: linear-gradient(135deg, rgba(249, 240, 2, 0.15), rgba(255, 42, 109, 0.17));
+  color: var(--cyber-yellow);
+  box-shadow: inset 0 0 12px rgba(255, 42, 109, 0.12);
+}
+
+.app-shell.theme-cyberpunk .topbar {
+  border-color: var(--cyber-line-soft);
+  background: linear-gradient(90deg, rgba(18, 6, 44, 0.45), rgba(10, 6, 20, 0.2));
+}
+
+.app-shell.theme-cyberpunk .nav-tabs {
+  gap: clamp(10px, 1.7vw, 24px);
+}
+
+.app-shell.theme-cyberpunk .nav-tabs button {
+  color: var(--cyber-muted);
+  font-family: var(--cyber-font-display);
+  font-size: 0.68rem;
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+}
+
+.app-shell.theme-cyberpunk .nav-tabs button:hover,
+.app-shell.theme-cyberpunk .nav-tabs button.active {
+  color: var(--cyber-text);
+}
+
+.app-shell.theme-cyberpunk .nav-tabs button.active {
+  text-shadow: 0 0 9px rgba(255, 42, 109, 0.38);
+}
+
+.app-shell.theme-cyberpunk .nav-tabs button.active::after {
+  height: 2px;
+  background: linear-gradient(90deg, var(--cyber-magenta), var(--cyber-purple));
+  box-shadow: 0 0 10px rgba(255, 42, 109, 0.45);
+}
+
+.app-shell.theme-cyberpunk .avatar {
+  border: 1px solid var(--cyber-line);
+  border-radius: 2px 10px 2px 10px;
+  background: linear-gradient(135deg, rgba(5, 217, 232, 0.25), rgba(123, 44, 255, 0.35));
+  color: var(--cyber-text);
+}
+
+.app-shell.theme-cyberpunk .alert-count {
+  border-color: var(--cyber-bg);
+  background: var(--cyber-magenta);
+  color: var(--cyber-bg);
+}
+
+.app-shell.theme-cyberpunk .demo-pill {
+  border-color: var(--cyber-line);
+  border-radius: 0;
+  background: rgba(5, 217, 232, 0.08);
+  color: var(--cyber-cyan);
+  font-family: var(--cyber-font-display);
+  font-size: 0.58rem;
+}
+
+.app-shell.theme-cyberpunk .panel {
+  position: relative;
+  isolation: isolate;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.app-shell.theme-cyberpunk .panel::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border: 1px solid transparent;
+  background:
+    linear-gradient(155deg, rgba(18, 6, 44, 0.92), rgba(10, 6, 20, 0.95)) padding-box,
+    linear-gradient(135deg, rgba(5, 217, 232, 0.58), rgba(123, 44, 255, 0.34) 58%, rgba(255, 42, 109, 0.4)) border-box;
+  box-shadow: inset 0 0 24px rgba(255, 42, 109, 0.065), inset 0 0 2px rgba(5, 217, 232, 0.7), 0 14px 36px rgba(0, 0, 0, 0.28);
+  clip-path: polygon(0 0, calc(100% - var(--cyber-panel-cut)) 0, 100% var(--cyber-panel-cut), 100% 100%, var(--cyber-panel-cut) 100%, 0 calc(100% - var(--cyber-panel-cut)));
+  content: '';
+  pointer-events: none;
+}
+
+.app-shell.theme-cyberpunk :is(.alert-modal, .settings-modal, .log-event-modal, .event-detail-modal)::before {
+  background:
+    linear-gradient(155deg, rgba(18, 6, 44, 0.99), rgba(10, 6, 20, 0.99)) padding-box,
+    linear-gradient(135deg, var(--cyber-cyan), rgba(123, 44, 255, 0.55) 58%, var(--cyber-magenta)) border-box;
+  box-shadow: inset 0 0 30px rgba(255, 42, 109, 0.08), 0 20px 70px rgba(0, 0, 0, 0.58);
+}
+
+.app-shell.theme-cyberpunk :is(.kpi-icon.blue, .kpi-icon.green) {
+  border: 1px solid rgba(5, 217, 232, 0.45);
+  border-radius: 2px 8px 2px 8px;
+  background: rgba(5, 217, 232, 0.09);
+  color: var(--cyber-cyan);
+}
+
+.app-shell.theme-cyberpunk :is(.kpi-icon.orange, .kpi-icon.red) {
+  border: 1px solid rgba(255, 42, 109, 0.46);
+  border-radius: 2px 8px 2px 8px;
+  background: rgba(255, 42, 109, 0.09);
+  color: var(--cyber-magenta);
+}
+
+.app-shell.theme-cyberpunk :is(.kpi span, .kpi small, .chain-meta, .chain-foot, .detail-copy span, .timeline-summary > span, .footer, .alert-id, .alert-card-bottom, .entity-copy small, .log-count) {
+  color: var(--cyber-muted);
+}
+
+.app-shell.theme-cyberpunk :is(.kpi strong, .timeline-summary strong, .coverage-ring strong, .incident-risk-gauge strong, .history-risk, .entity-risk strong, .score-cell) {
+  color: var(--cyber-text);
+  font-family: var(--cyber-font-display);
+  font-weight: 600;
+  text-shadow: 0 0 10px rgba(5, 217, 232, 0.22);
+}
+
+.app-shell.theme-cyberpunk .kpi strong {
+  font-size: 1.35rem;
+}
+
+.app-shell.theme-cyberpunk .kpi :is(.positive, .critical-text) {
+  color: var(--cyber-yellow);
+}
+
+.app-shell.theme-cyberpunk .button-primary {
+  position: relative;
+  isolation: isolate;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--cyber-bg);
+  font-family: var(--cyber-font-display);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+  box-shadow: none;
+}
+
+.app-shell.theme-cyberpunk .button-primary::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: var(--cyber-yellow);
+  clip-path: polygon(9px 0, 100% 0, calc(100% - 9px) 100%, 0 100%);
+  content: '';
+  transition: background-color 140ms ease;
+}
+
+.app-shell.theme-cyberpunk .button-primary:hover::before {
+  background: #fff94d;
+}
+
+.app-shell.theme-cyberpunk .button-primary:disabled::before {
+  background: #77752b;
+}
+
+.app-shell.theme-cyberpunk :is(.button-secondary, .history-open, .log-pagination button, .incident-event-expand, .incident-event-stage, .log-event-related-links button) {
+  border: 1px solid var(--cyber-line);
+  border-radius: 0;
+  background: rgba(5, 217, 232, 0.07);
+  color: var(--cyber-cyan);
+  font-family: var(--cyber-font-ui);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.app-shell.theme-cyberpunk :is(.button-secondary, .history-open, .log-pagination button, .incident-event-expand, .incident-event-stage, .log-event-related-links button):hover {
+  border-color: var(--cyber-magenta);
+  background: rgba(255, 42, 109, 0.12);
+  color: var(--cyber-text);
+}
+
+.app-shell.theme-cyberpunk :is(.icon-btn, .close-btn) {
+  border: 1px solid var(--cyber-line);
+  border-radius: 2px 8px 2px 8px;
+  background: rgba(5, 217, 232, 0.06);
+  color: var(--cyber-cyan);
+}
+
+.app-shell.theme-cyberpunk :is(.icon-btn, .close-btn):hover {
+  border-color: var(--cyber-magenta);
+  background: rgba(255, 42, 109, 0.13);
+  color: var(--cyber-text);
+}
+
+.app-shell.theme-cyberpunk :is(.text-button, .log-event-open, .log-incident-link) {
+  color: var(--cyber-cyan);
+}
+
+.app-shell.theme-cyberpunk .text-button:hover,
+.app-shell.theme-cyberpunk :is(.log-event-open, .log-incident-link):hover {
+  color: var(--cyber-magenta);
+}
+
+.app-shell.theme-cyberpunk :is(.chain-node, .incident-stage-card, .alert-card, .incident-event-card, .incident-activity-row, .incident-selection, .severity-count, .incident-asset, .risk-formula, .history-status, .history-open, .log-event-related-list li, .event-entity-list li, .event-related-list button, .incident-event-expand, .incident-event-stage, .recommendation-priority) {
+  position: relative;
+  isolation: isolate;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--cyber-text);
+}
+
+.app-shell.theme-cyberpunk :is(.chain-node, .incident-stage-card, .alert-card, .incident-event-card, .incident-activity-row, .incident-selection, .severity-count, .incident-asset, .risk-formula, .history-status, .history-open, .log-event-related-list li, .event-entity-list li, .event-related-list button, .incident-event-expand, .incident-event-stage, .recommendation-priority)::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border: 1px solid var(--cyber-line-soft);
+  background: linear-gradient(155deg, rgba(18, 6, 44, 0.72), rgba(10, 6, 20, 0.82));
+  clip-path: polygon(0 0, calc(100% - var(--cyber-card-cut)) 0, 100% var(--cyber-card-cut), 100% 100%, var(--cyber-card-cut) 100%, 0 calc(100% - var(--cyber-card-cut)));
+  content: '';
+  pointer-events: none;
+}
+
+.app-shell.theme-cyberpunk :is(.chain-node, .incident-stage-card, .alert-card, .incident-event-card, .incident-activity-row, .incident-selection, .history-open, .event-related-list button):hover::before,
+.app-shell.theme-cyberpunk :is(.chain-node.selected, .incident-stage-card.selected, .incident-event.selected .incident-event-card, .incident-activity-row:hover)::before,
+.app-shell.theme-cyberpunk .incidents-table tbody tr.selected .incident-select::before {
+  border-color: rgba(255, 42, 109, 0.72);
+  background: linear-gradient(155deg, rgba(255, 42, 109, 0.12), rgba(18, 6, 44, 0.88));
+  box-shadow: inset 0 0 15px rgba(255, 42, 109, 0.1), 0 0 12px rgba(255, 42, 109, 0.08);
+}
+
+.app-shell.theme-cyberpunk :is(.chain-node, .incident-stage-card, .alert-card) {
+  transition: color 140ms ease, transform 140ms ease;
+}
+
+.app-shell.theme-cyberpunk :is(.chain-node, .incident-stage-card, .alert-card):hover {
+  transform: translateY(-1px);
+}
+
+.app-shell.theme-cyberpunk :is(.chain-node.selected, .incident-stage-card.selected) {
+  color: var(--cyber-text);
+}
+
+.app-shell.theme-cyberpunk :is(.chain-node .node-symbol, .detail-index) {
+  border: 1px solid var(--cyber-line);
+  border-radius: 2px 7px 2px 7px;
+  background: rgba(5, 217, 232, 0.1);
+  color: var(--cyber-cyan);
+}
+
+.app-shell.theme-cyberpunk :is(.node-top, .node-risk, .chain-meta b, .chain-node .stage-status) {
+  color: var(--cyber-muted);
+}
+
+.app-shell.theme-cyberpunk .chain-detail {
+  border-color: var(--cyber-line-soft);
+  border-radius: 0;
+  background: rgba(5, 217, 232, 0.035);
+}
+
+.app-shell.theme-cyberpunk :is(.period-select, .coverage-state, .source-pill, .coverage-state, .incident-event-stage, .incident-stage-status, .graph-availability, .incident-status) {
+  border-color: var(--cyber-line);
+  border-radius: 0;
+  background: rgba(5, 217, 232, 0.06);
+  color: var(--cyber-cyan);
+}
+
+.app-shell.theme-cyberpunk :is(.severity, .log-severity) {
+  border: 1px solid transparent;
+  border-radius: 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.app-shell.theme-cyberpunk :is(.severity.critical, .log-severity.critical) {
+  border-color: rgba(255, 42, 109, 0.62);
+  background: rgba(255, 42, 109, 0.15);
+  color: #ff85ab;
+}
+
+.app-shell.theme-cyberpunk :is(.severity.high, .log-severity.high) {
+  border-color: rgba(249, 240, 2, 0.54);
+  background: rgba(249, 240, 2, 0.1);
+  color: var(--cyber-yellow);
+}
+
+.app-shell.theme-cyberpunk :is(.severity.medium, .log-severity.medium) {
+  border-color: rgba(123, 44, 255, 0.58);
+  background: rgba(123, 44, 255, 0.14);
+  color: #c9a9ff;
+}
+
+.app-shell.theme-cyberpunk :is(.severity.low, .severity.info, .log-severity.low, .log-severity.info) {
+  border-color: rgba(5, 217, 232, 0.48);
+  background: rgba(5, 217, 232, 0.1);
+  color: #75f4fb;
+}
+
+.app-shell.theme-cyberpunk :is(.incident-stage-status.observed, .incident-stage-status.not-observed, .incident-stage-status.unavailable, .graph-availability.unavailable) {
+  border-color: var(--cyber-line);
+  background: rgba(5, 217, 232, 0.06);
+  color: var(--cyber-muted);
+}
+
+.app-shell.theme-cyberpunk .incident-stage-status.observed {
+  color: #71f0c8;
+}
+
+.app-shell.theme-cyberpunk .incident-stage-status.not-observed,
+.app-shell.theme-cyberpunk .incident-data-warning-banner,
+.app-shell.theme-cyberpunk .graph-availability.partial {
+  border-color: rgba(249, 240, 2, 0.46);
+  color: var(--cyber-yellow);
+}
+
+.app-shell.theme-cyberpunk .funnel-track {
+  background: rgba(5, 217, 232, 0.12);
+}
+
+.app-shell.theme-cyberpunk .funnel-track span {
+  background: linear-gradient(90deg, var(--cyber-cyan), var(--cyber-purple), var(--cyber-magenta));
+}
+
+.app-shell.theme-cyberpunk :is(.entity-risk strong, .rule-row > span) {
+  color: var(--cyber-yellow);
+}
+
+.app-shell.theme-cyberpunk .incident-selection > :is(div, span) {
+  color: var(--cyber-text);
+}
+
+.app-shell.theme-cyberpunk :is(.severity-count-critical .severity, .severity-count-high .severity, .severity-count-medium .severity, .severity-count-low .severity) {
+  color: inherit;
+}
+
+.app-shell.theme-cyberpunk .content-grid,
+.app-shell.theme-cyberpunk .overview-lower-grid,
+.app-shell.theme-cyberpunk .overview-alerts-grid,
+.app-shell.theme-cyberpunk .incident-lower-grid {
+  gap: 16px;
+}
+
+.app-shell.theme-cyberpunk :is(.chart-note, .axis-label) {
+  fill: var(--cyber-muted);
+  font-family: var(--cyber-font-ui);
+  font-size: 0.7rem;
+}
+
+.app-shell.theme-cyberpunk .chart-line {
+  stroke: var(--cyber-cyan);
+  filter: drop-shadow(0 0 4px rgba(5, 217, 232, 0.35));
+}
+
+.app-shell.theme-cyberpunk .chart-area {
+  fill: rgba(5, 217, 232, 0.12);
+}
+
+.app-shell.theme-cyberpunk :is(.chart-point, .threshold) {
+  fill: var(--cyber-magenta);
+  stroke: var(--cyber-magenta);
+}
+
+.app-shell.theme-cyberpunk .chart-value {
+  fill: var(--cyber-yellow);
+  font-family: var(--cyber-font-display);
+}
+
+.app-shell.theme-cyberpunk .coverage-ring {
+  background: conic-gradient(var(--cyber-magenta) 0 var(--coverage, 100%), rgba(5, 217, 232, 0.14) var(--coverage, 100%) 100%);
+}
+
+.app-shell.theme-cyberpunk .coverage-ring::before {
+  border-radius: 0;
+  background: var(--cyber-bg-raised);
+  box-shadow: inset 0 0 16px rgba(5, 217, 232, 0.14);
+}
+
+.app-shell.theme-cyberpunk .incident-risk-gauge {
+  background: conic-gradient(var(--cyber-magenta) 0 var(--risk-progress), rgba(5, 217, 232, 0.14) var(--risk-progress) 100%);
+}
+
+.app-shell.theme-cyberpunk .incident-risk-gauge > div {
+  border: 1px solid var(--cyber-line);
+  border-radius: 50%;
+  background: var(--cyber-bg);
+}
+
+.app-shell.theme-cyberpunk .incident-graph-svg marker path {
+  fill: var(--cyber-cyan);
+}
+
+.app-shell.theme-cyberpunk .incident-graph-edge line {
+  stroke: rgba(5, 217, 232, 0.44);
+}
+
+.app-shell.theme-cyberpunk .incident-graph-edge.highlighted line,
+.app-shell.theme-cyberpunk .incident-graph-node.highlighted rect {
+  stroke: var(--cyber-magenta);
+}
+
+.app-shell.theme-cyberpunk .incident-graph-edge text {
+  fill: var(--cyber-text);
+  stroke: var(--cyber-bg);
+}
+
+.app-shell.theme-cyberpunk .incident-graph-node rect {
+  fill: rgba(18, 6, 44, 0.86);
+  stroke: var(--cyber-line);
+}
+
+.app-shell.theme-cyberpunk .incident-graph-label {
+  fill: var(--cyber-text);
+  font-family: var(--cyber-font-ui);
+}
+
+.app-shell.theme-cyberpunk .incident-graph-type {
+  fill: var(--cyber-muted);
+  font-family: var(--cyber-font-ui);
+}
+
+.app-shell.theme-cyberpunk :is(.incident-summary-facts dd, .risk-input-list dd, .incident-event-details p, .incident-event-entities, .incident-recommendation-list strong, .analyst-notes textarea) {
+  color: var(--cyber-text);
+}
+
+.app-shell.theme-cyberpunk :is(.incident-event-details b, .incident-event-entities > b, .analyst-notes > label, .risk-input-list dt, .incident-summary-facts dt) {
+  color: var(--cyber-muted);
+}
+
+.app-shell.theme-cyberpunk .risk-formula {
+  color: var(--cyber-cyan);
+  font-family: var(--cyber-font-ui);
+}
+
+.app-shell.theme-cyberpunk .risk-input-list > div,
+.app-shell.theme-cyberpunk .incident-recommendation-list li {
+  border-color: var(--cyber-line-soft);
+}
+
+.app-shell.theme-cyberpunk .risk-score-note strong {
+  color: var(--cyber-yellow);
+}
+
+.app-shell.theme-cyberpunk .analyst-notes textarea {
+  border-color: var(--cyber-line);
+  border-radius: 0;
+  background: rgba(10, 6, 20, 0.9);
+  font-size: 0.85rem;
+}
+
+.app-shell.theme-cyberpunk :is(.search-box, .source-filter, .history-search input, .history-filter select, .log-explorer-search input, .log-explorer-filter select, .log-explorer-filter input, .run-select select, .overview-filter select, .setting-row select, .incident-timeline-controls select) {
+  border: 1px solid var(--cyber-line);
+  border-radius: 0;
+  background: rgba(10, 6, 20, 0.92);
+  color: var(--cyber-text);
+  font-size: 0.82rem;
+}
+
+.app-shell.theme-cyberpunk :is(.search-box input, .source-filter select) {
+  color: var(--cyber-text);
+}
+
+.app-shell.theme-cyberpunk :is(input, textarea)::placeholder {
+  color: var(--cyber-muted);
+  opacity: 0.9;
+}
+
+.app-shell.theme-cyberpunk :is(select option, .source-filter option, .history-filter option, .log-explorer-filter option) {
+  background: var(--cyber-bg-raised);
+  color: var(--cyber-text);
+}
+
+.app-shell.theme-cyberpunk :is(.setting-row input[type='checkbox'], .range) {
+  accent-color: var(--cyber-yellow);
+}
+
+.app-shell.theme-cyberpunk :is(.incident-event-card, .incident-activity-row, .risk-formula, .history-open, .log-event-related-list li, .event-entity-list li, .event-related-list button, .incident-asset, .recommendation-priority) {
+  border-color: var(--cyber-line-soft);
+  color: var(--cyber-text);
+}
+
+.app-shell.theme-cyberpunk .incident-activity-row {
+  border-left: 2px solid var(--cyber-magenta);
+}
+
+.app-shell.theme-cyberpunk .alert-list-row {
+  border-color: var(--cyber-line-soft);
+  color: var(--cyber-text);
+}
+
+.app-shell.theme-cyberpunk .alert-list-row:hover {
+  background: rgba(5, 217, 232, 0.055);
+}
+
+.app-shell.theme-cyberpunk :is(.incident-stage-links a, .incident-select, .log-incident-link) {
+  color: var(--cyber-cyan);
+  text-decoration-color: rgba(5, 217, 232, 0.5);
+}
+
+.app-shell.theme-cyberpunk :is(.incident-stage-links a, .incident-select, .log-incident-link):hover {
+  color: var(--cyber-magenta);
+}
+
+.app-shell.theme-cyberpunk :is(.incident-activity-row:hover, .event-related-list button:hover) {
+  border-color: var(--cyber-magenta);
+}
+
+.app-shell.theme-cyberpunk :is(.history-table, .log-explorer-table, .incidents-table, .log-table) {
+  color: var(--cyber-text);
+}
+
+.app-shell.theme-cyberpunk :is(.history-table th, .log-explorer-table th, .incidents-table th, .log-table th) {
+  border-color: var(--cyber-line);
+  color: var(--cyber-cyan);
+  font-family: var(--cyber-font-display);
+  font-size: 0.63rem;
+  letter-spacing: 0.06em;
+}
+
+.app-shell.theme-cyberpunk :is(.history-table td, .log-explorer-table td, .incidents-table td, .log-table td) {
+  border-color: rgba(5, 217, 232, 0.12);
+  color: var(--cyber-text);
+  font-size: 0.78rem;
+}
+
+.app-shell.theme-cyberpunk :is(.history-table tbody tr:hover, .log-explorer-table tbody tr:hover, .incidents-table tbody tr:hover, .log-table tbody tr:hover) {
+  background: rgba(5, 217, 232, 0.055);
+}
+
+.app-shell.theme-cyberpunk :is(.history-table tbody tr.selected, .incidents-table tbody tr.selected) {
+  background: rgba(255, 42, 109, 0.1);
+}
+
+.app-shell.theme-cyberpunk .history-incident strong {
+  color: var(--cyber-cyan);
+}
+
+.app-shell.theme-cyberpunk .history-risk {
+  color: var(--cyber-yellow) !important;
+}
+
+.app-shell.theme-cyberpunk .history-risk small {
+  color: var(--cyber-muted);
+  font-family: var(--cyber-font-ui);
+}
+
+.app-shell.theme-cyberpunk :is(.history-run small, .history-incident span, .log-explorer-contract-note, .log-event-related-list span, .log-event-unavailable, .log-event-related-links small) {
+  color: var(--cyber-muted);
+}
+
+.app-shell.theme-cyberpunk .log-explorer-table-wrap {
+  border-color: var(--cyber-line-soft);
+  border-radius: 0;
+}
+
+.app-shell.theme-cyberpunk :is(.log-event-modal-header, .incident-summary-heading, .alert-modal-summary) {
+  border-color: var(--cyber-line-soft);
+}
+
+.app-shell.theme-cyberpunk :is(.log-event-facts dt, .log-event-evidence dt, .alert-modal-facts dt, .alert-evidence-list dt) {
+  color: var(--cyber-muted);
+  font-size: 0.67rem;
+}
+
+.app-shell.theme-cyberpunk :is(.log-event-facts dd, .log-event-evidence dd, .event-modal-summary > div > strong, .event-modal-facts dd, .event-evidence-grid dd, .alert-modal-facts dd, .alert-evidence-list dd) {
+  color: var(--cyber-text);
+  font-size: 0.8rem;
+}
+
+.app-shell.theme-cyberpunk :is(.log-event-detail-section, .alert-detail-section, .recommended-actions li) {
+  border-color: var(--cyber-line-soft);
+  color: var(--cyber-text);
+}
+
+.app-shell.theme-cyberpunk :is(.log-event-detail-section h3, .alert-detail-heading h3, .log-event-related-section > strong) {
+  color: var(--cyber-cyan);
+  font-family: var(--cyber-font-display);
+}
+
+.app-shell.theme-cyberpunk :is(.alert-detail-section, .recommended-actions li) {
+  background: rgba(5, 217, 232, 0.035);
+}
+
+.app-shell.theme-cyberpunk .action-number {
+  border: 1px solid rgba(255, 42, 109, 0.46);
+  border-radius: 0;
+  background: rgba(255, 42, 109, 0.14);
+  color: #ff9fbc;
+  font-family: var(--cyber-font-display);
+}
+
+.app-shell.theme-cyberpunk :is(.alert-explanation, .log-event-related-list strong) {
+  color: var(--cyber-text);
+}
+
+.app-shell.theme-cyberpunk .risk-factor-track {
+  background: rgba(5, 217, 232, 0.13);
+}
+
+.app-shell.theme-cyberpunk .risk-factor-track span {
+  background: linear-gradient(90deg, var(--cyber-cyan), var(--cyber-purple), var(--cyber-magenta));
+}
+
+.app-shell.theme-cyberpunk .action-number {
+  border: 1px solid rgba(255, 42, 109, 0.5);
+  border-radius: 0;
+  background: rgba(255, 42, 109, 0.14);
+  color: #ff9fbc;
+  font-family: var(--cyber-font-display);
+}
+
+.app-shell.theme-cyberpunk .action-priority {
+  color: var(--cyber-yellow);
+}
+
+.app-shell.theme-cyberpunk .settings-preview {
+  border-color: var(--cyber-line);
+  border-radius: 0;
+  background: linear-gradient(135deg, rgba(5, 217, 232, 0.08), rgba(123, 44, 255, 0.12), rgba(255, 42, 109, 0.07));
+}
+
+.app-shell.theme-cyberpunk .settings-preview :is(span, small) {
+  color: var(--cyber-muted);
+}
+
+.app-shell.theme-cyberpunk .settings-preview span {
+  color: var(--cyber-cyan);
+}
+
+.app-shell.theme-cyberpunk .setting-divider {
+  background: var(--cyber-line-soft);
+}
+
+.app-shell.theme-cyberpunk .modal-backdrop {
+  z-index: 30;
+  overflow-y: auto;
+  background: rgba(4, 2, 12, 0.82);
+  backdrop-filter: none;
+}
+
+.app-shell.theme-cyberpunk :is(.alert-modal, .settings-modal, .log-event-modal, .event-detail-modal) {
+  max-height: min(90vh, 900px);
+  overflow: auto;
+  border-radius: 0;
+  padding: clamp(16px, 2vw, 24px);
+  scrollbar-color: rgba(5, 217, 232, 0.45) rgba(18, 6, 44, 0.8);
+}
+
+.app-shell.theme-cyberpunk .close-btn {
+  flex: 0 0 auto;
+  width: 38px;
+  height: 38px;
+  font-family: var(--cyber-font-ui);
+  font-size: 1.4rem;
+}
+
+.app-shell.theme-cyberpunk [role='tooltip'] {
+  border: 1px solid var(--cyber-line);
+  border-radius: 0;
+  background: var(--cyber-bg-raised);
+  color: var(--cyber-text);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+.app-shell.theme-cyberpunk :is(button, a, input, select, textarea):focus-visible {
+  outline: 2px solid var(--cyber-yellow);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 1px rgba(10, 6, 20, 0.95), 0 0 12px rgba(249, 240, 2, 0.28);
+}
+
+.app-shell.theme-cyberpunk :is(button:disabled, input:disabled, select:disabled) {
+  cursor: not-allowed;
+  opacity: 0.46;
+  filter: saturate(0.5);
+}
+
+.app-shell.theme-cyberpunk ::selection {
+  background: rgba(255, 42, 109, 0.4);
+  color: var(--cyber-text);
+}
+
+.app-shell.theme-cyberpunk ::-webkit-scrollbar-thumb {
+  border-radius: 0;
+  background: rgba(5, 217, 232, 0.35);
+}
+
+.app-shell.theme-cyberpunk ::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 42, 109, 0.55);
+}
+
+@media (max-width: 720px) {
+  .app-shell.theme-cyberpunk .page-heading h1 {
+    font-size: 1.25rem;
+  }
+
+  .app-shell.theme-cyberpunk .nav-tabs button {
+    font-size: 0.62rem;
+  }
+}
+
+@media (max-width: 900px) and (min-width: 721px) {
+  .app-shell.theme-cyberpunk .topbar {
+    height: auto;
+    min-height: 72px;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    padding: 10px 0;
+  }
+
+  .app-shell.theme-cyberpunk .nav-tabs {
+    order: 3;
+    width: 100%;
+    height: 34px;
+    justify-content: center;
+    gap: clamp(12px, 3vw, 24px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .particle-topology[data-theme='cyberpunk']::before,
+  .particle-topology[data-theme='cyberpunk']::after {
+    animation: none;
+    transition: none;
+  }
+}
