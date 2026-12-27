@@ -29,9 +29,9 @@
 **/build/
 
 # Local database and runtime state
-ThreatTrace-Backend-Complete/backend/data/
-**/Python-Guy/simulator/data/
-CyberAttack-Detector-main (2)/CyberAttack-Detector-main/Python-Guy/ml-service/model/calibration.joblib
+backend/data/
+simulator/data/
+ml-service/model/calibration.joblib
 *.mv.db
 *.trace.db
 *.lock.db
