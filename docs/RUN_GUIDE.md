@@ -16,7 +16,7 @@ The workspace at `C:\Users\Admin\Downloads\sentinel\` contains three sub-project
 
 ```
 sentinel/
-├── sentinel-soc-v2/          # React + Vite frontend
+├── frontend/          # React + Vite frontend
 ├── ThreatTrace-Backend-Complete/
 │   └── backend/              # Spring Boot REST API
 └── CyberAttack-Detector-main (2)/
@@ -28,11 +28,11 @@ sentinel/
 
 ## 2. Setup Instructions
 
-### A. Frontend — `sentinel-soc-v2/`
+### A. Frontend — `frontend/`
 
 ```powershell
 # From the workspace root (sentinel/)
-Set-Location 'sentinel-soc-v2'
+Set-Location 'frontend'
 
 # Install Node.js dependencies
 npm ci
@@ -49,11 +49,11 @@ npm run dev
 # Vite will be available at http://localhost:5173 (or http://localhost:3000 if port is taken)
 ```
 
-### B. Backend — `ThreatTrace-Backend-Complete/backend/`
+### B. Backend — `backend/`
 
 ```powershell
 # From the workspace root (sentinel/)
-Set-Location 'ThreatTrace-Backend-Complete\backend'
+Set-Location 'backend'
 
 # Start the Spring Boot application using the included Maven wrapper
 # This will use the local H2 database (runtime data under backend/data/)
@@ -62,11 +62,11 @@ Set-Location 'ThreatTrace-Backend-Complete\backend'
 # H2 console (optional): http://localhost:8080/h2-console ( JDBC URL: jdbc:h2:file:./data/threattrace )
 ```
 
-### C. ML Service — `CyberAttack-Detector-main (2)\CyberAttack-Detector-main\Python-Guy\ml-service/`
+### C. ML Service — `ml-service/`
 
 ```powershell
 # From the workspace root (sentinel/)
-Set-Location 'CyberAttack-Detector-main (2)\CyberAttack-Detector-main\Python-Guy\ml-service'
+Set-Location 'ml-service'
 
 # Create and activate a Python virtual environment
 py -3.12 -m venv .venv
@@ -89,18 +89,18 @@ Start all three services in separate terminal windows (PowerShell recommended):
 
 ```powershell
 # Terminal 1 — ML Service (scoring)
-Set-Location 'CyberAttack-Detector-main (2)\CyberAttack-Detector-main\Python-Guy\ml-service'
+Set-Location 'ml-service'
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 python -m uvicorn app:app --host 127.0.0.1 --port 8000
 
 # Terminal 2 — Backend (API)
-Set-Location 'ThreatTrace-Backend-Complete\backend'
+Set-Location 'backend'
 .\mvnw.cmd spring-boot:run
 
 # Terminal 3 — Frontend (UI)
-Set-Location 'sentinel-soc-v2'
+Set-Location 'frontend'
 npm ci
 $env:VITE_USE_MOCK = 'false'
 $env:VITE_API_BASE = 'http://localhost:8080/api/v1'
@@ -118,33 +118,33 @@ Once all three are running:
 From the workspace root, run each component's test suite:
 
 ```powershell
-# Frontend tests (in sentinel-soc-v2)
-Set-Location 'sentinel-soc-v2'
+# Frontend tests (in frontend)
+Set-Location 'frontend'
 npm test          # runs vitest (30 tests)
 
-# Backend tests (in ThreatTrace-Backend-Complete/backend)
-Set-Location 'ThreatTrace-Backend-Complete\backend'
+# Backend tests (in backend)
+Set-Location 'backend'
 .\mvnw.cmd test   # runs 69 unit tests
 
-# ML service tests (in CyberAttack-Detector-main (2)\CyberAttack-Detector-main\Python-Guy\ml-service)
-Set-Location 'CyberAttack-Detector-main (2)\CyberAttack-Detector-main\Python-Guy\ml-service'
+# ML service tests (in ml-service)
+Set-Location 'ml-service'
 python -m pytest test_features.py test_app.py -v  # runs 36 tests
 ```
 
 ## 5. Building the Frontend (Production)
 
 ```powershell
-Set-Location 'sentinel-soc-v2'
+Set-Location 'frontend'
 npm run build     # Vite production build (outputs to dist/)
 ```
 
 ## 6. Important Notes
 
-- **H2 Database**: The backend uses a local file-based H2 database under `ThreatTrace-Backend-Complete/backend/data/`. This directory is excluded from version control (see `.gitignore`). Runtime data (tables, runs, events) is stored there. The H2 console is available at `http://localhost:8080/h2-console` if needed.
+- **H2 Database**: The backend uses a local file-based H2 database under `backend/data/`. This directory is excluded from version control (see `.gitignore`). Runtime data (tables, runs, events) is stored there. The H2 console is available at `http://localhost:8080/h2-console` if needed.
 
 - **Environment files**: 
-  - `sentinel-soc-v2/.env.local` — Local env (gitignored); points at `http://localhost:8080/api/v1`
-  - `sentinel-soc-v2/.env.example` — Documented frontend settings (`VITE_API_BASE`, `VITE_USE_MOCK`)
+  - `frontend/.env.local` — Local env (gitignored); points at `http://localhost:8080/api/v1`
+  - `frontend/.env.example` — Documented frontend settings (`VITE_API_BASE`, `VITE_USE_MOCK`)
   - Do not edit `.env` or `.env.local` directly; use PowerShell env var assignment as shown above.
 
 - **Model artifacts**: The ML service `model/` directory (isolation_forest.joblib, scaler.joblib, baselines.joblib, calibration.joblib) is retained in version control. Do not exclude from git.
@@ -163,7 +163,7 @@ The Python simulator can generate test data:
 
 ```powershell
 # From the ML service directory
-Set-Location 'CyberAttack-Detector-main (2)\CyberAttack-Detector-main\Python-Guy\ml-service'
+Set-Location 'ml-service'
 
 # Generate attack and benign log data (creates data/run.json, data/run.txt, etc.)
 python -m simulator.build_run
@@ -172,7 +172,7 @@ python -m simulator.build_run
 python -m simulator.generate_benign
 ```
 
-Generated data appears under `CyberAttack-Detector-main (2)\CyberAttack-Detector-main\Python-Guy\ml-service\data/`.
+Generated data appears under `ml-service\data/`.
 
 ## 8. Quick Verify
 

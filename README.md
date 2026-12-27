@@ -6,8 +6,8 @@ a Python FastAPI anomaly-scoring service.
 ## Repository layout
 
 ```text
-sentinel-soc-v2/                                      React + Vite frontend
-ThreatTrace-Backend-Complete/backend/                 Spring Boot REST API
+frontend/                                      React + Vite frontend
+backend/                 Spring Boot REST API
 CyberAttack-Detector-main (2)/CyberAttack-Detector-main/
   Python-Guy/ml-service/                              FastAPI scoring service
 ```
@@ -35,7 +35,7 @@ simulator assets separately.
 Start the ML service:
 
 ```powershell
-Set-Location 'CyberAttack-Detector-main (2)\CyberAttack-Detector-main\Python-Guy\ml-service'
+Set-Location 'ml-service'
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
@@ -45,18 +45,18 @@ python -m uvicorn app:app --host 127.0.0.1 --port 8000
 Start the backend in another terminal:
 
 ```powershell
-Set-Location 'ThreatTrace-Backend-Complete\backend'
+Set-Location 'backend'
 .\mvnw.cmd spring-boot:run
 ```
 
 The backend uses a local file-based H2 database under
-`ThreatTrace-Backend-Complete\backend\data`. That database is runtime state
+`backend\data`. That database is runtime state
 and is excluded from version control.
 
 Start the frontend in another terminal:
 
 ```powershell
-Set-Location 'sentinel-soc-v2'
+Set-Location 'frontend'
 npm ci
 $env:VITE_USE_MOCK = 'false'
 $env:VITE_API_BASE = 'http://localhost:8080/api/v1'
@@ -74,18 +74,18 @@ into the bundled demo data. Local `.env` and `.env.local` files are ignored;
 Run each command from the workspace root in its own terminal:
 
 ```powershell
-Set-Location 'sentinel-soc-v2'
+Set-Location 'frontend'
 npm test
 npm run build
 ```
 
 ```powershell
-Set-Location 'ThreatTrace-Backend-Complete\backend'
+Set-Location 'backend'
 .\mvnw.cmd test
 ```
 
 ```powershell
-Set-Location 'CyberAttack-Detector-main (2)\CyberAttack-Detector-main\Python-Guy\ml-service'
+Set-Location 'ml-service'
 python -m pytest test_features.py -v
 ```
 
